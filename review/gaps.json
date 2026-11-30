@@ -1,0 +1,170 @@
+[
+  {
+    "id": "G01",
+    "title": "Reconcile actor coverage and Scope 3 source-response boundaries",
+    "policy_ids": [
+      463,
+      467,
+      695,
+      696
+    ],
+    "priority": "high",
+    "type": "source reconciliation",
+    "missing_link": "Financial-institution/trustee and ESOS undertaking taxonomy; conditional/phased Scope3 versus saved nulls.",
+    "influence": "Could change a matched feature assessment, especially 695 coverage; no rescore follows automatically.",
+    "next_action": "Compare the exact frozen questionnaire and original policy responses with dated legal provisions; document which sub-regime/entity each answer represents.",
+    "tractability": "high"
+  },
+  {
+    "id": "G02",
+    "title": "Replicate SECR energy inference and expand outcome coverage",
+    "policy_ids": [
+      698
+    ],
+    "priority": "high",
+    "type": "empirical evidence gap",
+    "missing_link": "Uncertain pooled estimate; 2021 table/prose discrepancy; exclusions of quoted, transport and overseas use.",
+    "influence": "Could strengthen, weaken or reverse an adequacy interpretation for the expansion rather than the predecessor.",
+    "next_action": "Reproduce synthetic-DiD uncertainty and shock sensitivity; extend post2022 energy and actual GHG outcomes by eligible cohort.",
+    "tractability": "moderate"
+  },
+  {
+    "id": "G03",
+    "title": "Close direct-study retrieval and version gaps",
+    "policy_ids": [
+      696,
+      694,
+      698,
+      699
+    ],
+    "priority": "high",
+    "type": "retrieval / appraisal gap",
+    "missing_link": "Relevant inaccessible full texts and working/published version differences.",
+    "influence": "Methods, treatment dates and uncertainty may change current low-confidence assessments.",
+    "next_action": "Use the linked awaiting_full_text ledger; obtain author/repository copies, inspect tables and compare version changes before upgrading confidence.",
+    "tractability": "moderate"
+  },
+  {
+    "id": "G04",
+    "title": "Measure decision-useful reporting and actual user choices",
+    "policy_ids": [
+      463,
+      476,
+      694,
+      699
+    ],
+    "priority": "high",
+    "type": "missing causal link",
+    "missing_link": "Requirement → specific comparable information → understanding → changed decision.",
+    "influence": "Would distinguish formal implementation from effective information use.",
+    "next_action": "Representative report-content audit linked to users; randomized comprehension/format tests; separate investor selection from treatment.",
+    "tractability": "moderate"
+  },
+  {
+    "id": "G05",
+    "title": "Separate pension governance from real portfolio and beneficiary effects",
+    "policy_ids": [
+      467,
+      695
+    ],
+    "priority": "high",
+    "type": "population / outcome gap",
+    "missing_link": "Reporting and scenario analysis → trustee action → assets/financed emissions → risk-adjusted beneficiary outcomes.",
+    "influence": "Could qualify claims of both climate effectiveness and financial-risk protection.",
+    "next_action": "Link phased scheme exposure to trustee decisions and holdings; test additionality, delegation and costs with suitable counterfactuals.",
+    "tractability": "moderate"
+  },
+  {
+    "id": "G06",
+    "title": "Evaluate the Green Claims Code’s incremental market effect",
+    "policy_ids": [
+      465
+    ],
+    "priority": "high",
+    "type": "attribution / measurement gap",
+    "missing_link": "Existing law/Code/enforcement → truthful claims → comprehension → purchases/disposal and organizational/supply-chain responses.",
+    "influence": "Selected audits document problems but cannot identify what would have happened without the Code.",
+    "next_action": "Representative repeat claim audit including private substantiation and omissions; compare exposure/enforcement timing; measure actual choices and distributional effects.",
+    "tractability": "moderate"
+  },
+  {
+    "id": "G07",
+    "title": "Trace ESOS recommendations to additional implemented savings",
+    "policy_ids": [
+      696
+    ],
+    "priority": "high",
+    "type": "missing causal link",
+    "missing_link": "Audit/action plan → investment → additional energy savings, persistence and value for money.",
+    "influence": "Would distinguish reported/attributed savings from causal impact and resolve implementation barriers.",
+    "next_action": "Complete the scheduled final evaluation and inspect Phase1/2 econometrics; validate Phase3 implementation using meters and costs, reporting shock/selection sensitivity.",
+    "tractability": "moderate"
+  },
+  {
+    "id": "G08",
+    "title": "Test assurance scope, independence and incentives",
+    "policy_ids": [
+      463,
+      467,
+      476,
+      694,
+      695,
+      698
+    ],
+    "priority": "medium",
+    "type": "mechanism / transfer gap",
+    "missing_link": "Assurance presence → credible measurement; financed emissions and pension-specific transfer.",
+    "influence": "Would clarify what the rubric’s verification feature captures and omits.",
+    "next_action": "Match assurance scope/provider/incentives to measurement corrections; distinguish reporting changes from actual emissions changes.",
+    "tractability": "moderate"
+  },
+  {
+    "id": "G09",
+    "title": "Track leakage, private-company coverage and distributional costs",
+    "policy_ids": [
+      694,
+      698,
+      699
+    ],
+    "priority": "medium",
+    "type": "unscored outcome",
+    "missing_link": "Emissions reduction versus asset divestiture, boundary changes, leakage and heterogeneous compliance burden.",
+    "influence": "Reported improvements can coexist with unchanged system emissions or uneven costs.",
+    "next_action": "Follow facilities/assets across ownership and reporting boundaries; measure SME/supplier and user costs rather than extrapolating listed-company averages.",
+    "tractability": "moderate"
+  },
+  {
+    "id": "G10",
+    "title": "Match bank disclosure constructs to lending and risk outcomes",
+    "policy_ids": [
+      476
+    ],
+    "priority": "medium",
+    "type": "mechanism / replication gap",
+    "missing_link": "Disclosure quantity/tone → risk understanding → lending; existing borrower incentives.",
+    "influence": "Could explain conflicting bank associations without attributing them to UK supervision.",
+    "next_action": "Replicate alternative text/tone measures in the same bank/borrower sample; evaluate dated UK supervisory exposure and risk outcomes.",
+    "tractability": "moderate"
+  },
+  {
+    "id": "G11",
+    "title": "Complete bibliographic screening and citation closure",
+    "policy_ids": [
+      463,
+      465,
+      467,
+      476,
+      694,
+      695,
+      696,
+      698,
+      699
+    ],
+    "priority": "high",
+    "type": "search coverage gap",
+    "missing_link": "Initial frozen citation screening is complete; retained eligibility, full-primary/version appraisal and further citation rounds remain open.",
+    "influence": "Additional contrary/direct evidence may alter any policy synthesis.",
+    "next_action": "Adjudicate retained candidates by selected UK/predecessor scope and specified mechanism gaps; compare necessary primary versions and chase direct studies/reviews to the protocol closure condition. Defined broad strand inventories are count-retrieved; service failure is not absence.",
+    "tractability": "moderate; source and identity specific"
+  }
+]

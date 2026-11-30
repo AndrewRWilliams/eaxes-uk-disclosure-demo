@@ -1,0 +1,468 @@
+---
+type: policy
+title: "The Energy Savings Opportunity Scheme Regulations 2014"
+policy_tool_id: 696
+jurisdiction: "United Kingdom of Great Britain and Northern Ireland (the)"
+domains:
+  - "Climate-related disclosure"
+effective_year_raw: "2014"
+effective_years: [2014]
+score_Disclosure: 1.51
+source_url: "https://web.archive.org/web/20240830105354/https://www.legislation.gov.uk/uksi/2014/1643"
+survey_year: 2025
+source: Oxford Climate Policy Monitor
+---
+
+# The Energy Savings Opportunity Scheme Regulations 2014
+
+**Jurisdiction:** [[United Kingdom of Great Britain and Northern Ireland (the)]]  
+**Domains:** [[Climate-related disclosure]]  
+**Effective:** [[2014]]
+
+## Description
+
+The Energy Savings Opportunity Scheme applies to large undertakings and groups containing large undertakings in the UK, and requires them to monitor and report on their energy consumption, carry out audits aimed at energy saving and efficiency, and implement energy reduction measures.
+
+## Source
+
+- [Primary source](https://web.archive.org/web/20240830105354/https://www.legislation.gov.uk/uksi/2014/1643)
+
+## Evaluation
+
+### Climate-related disclosure
+
+Total score: **1.51** across 4 evaluations.
+
+| Principle | Score |
+| --- | --- |
+| [[Ambition]] | 0 |
+| [[Comprehensiveness]] | 40 |
+| [[Implementation]] | 33.33 |
+| [[Stringency]] | 78.13 |
+
+#### [[Ambition]] — 0
+
+_Measures policy ambition to drive comprehensive climate disclosure practices_
+
+##### [[Climate-related disclosure — Disclosure Of Emissions]]
+
+weight `0` · score `0` · weighted `0`
+
+- **[[Climate-related disclosure — Disclose (disclosureOfEmissions)]]** — datapoint `A_DE_1`, applies: `False`, score `0`
+- **[[Climate-related disclosure — Methodologies (disclosureOfEmissions)]]** — datapoint `A_DE_3`, applies: `False`, score `0`
+- **[[Climate-related disclosure — Scope (disclosureOfEmissions)]]** — datapoint `A_DE_2`, applies: `False`, score `0`
+- **[[Climate-related disclosure — Tpv Emissions Inventory (disclosureOfEmissions)]]** — datapoint `A_DE_4`, applies: `False`, score `0`
+
+##### [[Climate-related disclosure — Disclosure Of Risks]]
+
+weight `0` · score `0` · weighted `0`
+
+- **[[Climate-related disclosure — Double Materiality (disclosureOfRisks)]]** — datapoint `A_DR_2`, applies: `False`, score `0`
+- **[[Climate-related disclosure — Double Materiality Transition (disclosureOfRisks)]]** — datapoint `A_DR_5`, applies: `False`, score `0`
+- **[[Climate-related disclosure — Methodologies (disclosureOfRisks)]]** — datapoint `A_DR_3`, applies: `False`, score `0`
+- **[[Climate-related disclosure — Methodologies Transition Risk (disclosureOfRisks)]]** — datapoint `A_DR_6`, applies: `False`, score `0`
+- **[[Climate-related disclosure — Physical Risk (disclosureOfRisks)]]** — datapoint `A_DR_1`, applies: `False`, score `0`
+- **[[Climate-related disclosure — Transition Risk (disclosureOfRisks)]]** — datapoint `A_DR_4`, applies: `False`, score `0`
+
+##### [[Climate-related disclosure — Offsets]]
+
+weight `0` · score `0` · weighted `0`
+
+- **[[Climate-related disclosure — Certified (offsets)]]** — datapoint `A_DO_4`, applies: `False`, score `0`
+- **[[Climate-related disclosure — Offsets (offsets)]]** — datapoint `A_DO_1`, applies: `False`, score `0`
+- **[[Climate-related disclosure — Offsets Purchases (offsets)]]** — datapoint `A_DO_2`, applies: `False`, score `0`
+- **[[Climate-related disclosure — Verification (offsets)]]** — datapoint `A_DO_3`, applies: `False`, score `0`
+
+##### [[Climate-related disclosure — Targets And Plans]]
+
+weight `0` · score `0` · weighted `0`
+
+- **[[Climate-related disclosure — Methodologies (targetsAndPlans)]]** — datapoint `A_DTP_8`, applies: `False`, score `0`
+- **[[Climate-related disclosure — Net Zero Target (targetsAndPlans)]]** — datapoint `A_DTP_2`, applies: `False`, score `0`
+- **[[Climate-related disclosure — Other Targets (targetsAndPlans)]]** — datapoint `A_DTP_5`, applies: `False`, score `0`
+- **[[Climate-related disclosure — Plans (targetsAndPlans)]]** — datapoint `A_DTP_6`, applies: `False`, score `0`
+- **[[Climate-related disclosure — Progress (targetsAndPlans)]]** — datapoint `A_DTP_3`, applies: `False`, score `0`
+- **[[Climate-related disclosure — Progress Two (targetsAndPlans)]]** — datapoint `A_DTP_7`, applies: `False`, score `0`
+- **[[Climate-related disclosure — Scope (targetsAndPlans)]]** — datapoint `A_DTP_4`, applies: `False`, score `0`
+- **[[Climate-related disclosure — Targets (targetsAndPlans)]]** — datapoint `A_DTP_1`, applies: `False`, score `0`
+
+
+#### [[Comprehensiveness]] — 40
+
+_Evaluates the extent to which the policy tool covers all relevant aspects of disclosure, including scope, depth, and breadth of information required._
+
+##### [[Climate-related disclosure — Targeted Entities]]
+
+weight `1` · score `0.4` · weighted `0.4`
+
+- **[[Climate-related disclosure — Financial Institutions (targetedEntities)]]** — datapoint `C_3`, applies: `True`, score `0`
+    - ❌ **Q1.1.3** · score `0`
+        - _Q:_ With regard to climate-related disclosure, which of the following entities are targeted through this policy tool? Identify each targeted entity using an X.Note: With regard to sectoral actors, in cases where mandatory and voluntary obligations are mixed (e.g. mandatory for one sector, voluntary for another), select "mandatory" as there will be further opportunity to clarify.
+        - _A:_ Not targeted
+        - _Rule:_ `Question 1.1.3 contains: 'Mandatory'`
+    - ❌ **Q1.1.3** · score `0`
+        - _Q:_ With regard to climate-related disclosure, which of the following entities are targeted through this policy tool? Identify each targeted entity using an X.Note: With regard to sectoral actors, in cases where mandatory and voluntary obligations are mixed (e.g. mandatory for one sector, voluntary for another), select "mandatory" as there will be further opportunity to clarify.
+        - _A:_ Not targeted
+        - _Rule:_ `Question 1.1.3 contains: 'Voluntary'`
+- **[[Climate-related disclosure — Private Companies (targetedEntities)]]** — datapoint `C_2`, applies: `True`, score `100`
+    - ✅ **Q1.1.2** · score `100`
+        - _Q:_ With regard to climate-related disclosure, which of the following entities are targeted through this policy tool? Identify each targeted entity using an X.Note: With regard to sectoral actors, in cases where mandatory and voluntary obligations are mixed (e.g. mandatory for one sector, voluntary for another), select "mandatory" as there will be further opportunity to clarify.
+        - _A:_ Mandatory
+        - _Rule:_ `Question 1.1.2 contains: 'Mandatory'`
+    - ❌ **Q1.1.2** · score `0`
+        - _Q:_ With regard to climate-related disclosure, which of the following entities are targeted through this policy tool? Identify each targeted entity using an X.Note: With regard to sectoral actors, in cases where mandatory and voluntary obligations are mixed (e.g. mandatory for one sector, voluntary for another), select "mandatory" as there will be further opportunity to clarify.
+        - _A:_ Mandatory
+        - _Rule:_ `Question 1.1.2 contains: 'Voluntary'`
+- **[[Climate-related disclosure — Publicly Listed Companies (targetedEntities)]]** — datapoint `C_1`, applies: `True`, score `100`
+    - ✅ **Q1.1.1** · score `100`
+        - _Q:_ With regard to climate-related disclosure, which of the following entities are targeted through this policy tool? Identify each targeted entity using an X.Note: With regard to sectoral actors, in cases where mandatory and voluntary obligations are mixed (e.g. mandatory for one sector, voluntary for another), select "mandatory" as there will be further opportunity to clarify.
+        - _A:_ Mandatory
+        - _Rule:_ `Question 1.1.1 contains: 'Mandatory'`
+    - ❌ **Q1.1.1** · score `0`
+        - _Q:_ With regard to climate-related disclosure, which of the following entities are targeted through this policy tool? Identify each targeted entity using an X.Note: With regard to sectoral actors, in cases where mandatory and voluntary obligations are mixed (e.g. mandatory for one sector, voluntary for another), select "mandatory" as there will be further opportunity to clarify.
+        - _A:_ Mandatory
+        - _Rule:_ `Question 1.1.1 contains: 'Voluntary'`
+- **[[Climate-related disclosure — Smes (targetedEntities)]]** — datapoint `C_4`, applies: `True`, score `0`
+    - ❌ **Q1.1.4** · score `0`
+        - _Q:_ With regard to climate-related disclosure, which of the following entities are targeted through this policy tool? Identify each targeted entity using an X.Note: With regard to sectoral actors, in cases where mandatory and voluntary obligations are mixed (e.g. mandatory for one sector, voluntary for another), select "mandatory" as there will be further opportunity to clarify.
+        - _A:_ Not targeted
+        - _Rule:_ `Question 1.1.4 contains: 'Mandatory'`
+    - ❌ **Q1.1.4** · score `0`
+        - _Q:_ With regard to climate-related disclosure, which of the following entities are targeted through this policy tool? Identify each targeted entity using an X.Note: With regard to sectoral actors, in cases where mandatory and voluntary obligations are mixed (e.g. mandatory for one sector, voluntary for another), select "mandatory" as there will be further opportunity to clarify.
+        - _A:_ Not targeted
+        - _Rule:_ `Question 1.1.4 contains: 'Voluntary'`
+- **[[Climate-related disclosure — State Owned Enterprises (targetedEntities)]]** — datapoint `C_5`, applies: `True`, score `0`
+    - ❌ **Q1.1.5** · score `0`
+        - _Q:_ With regard to climate-related disclosure, which of the following entities are targeted through this policy tool? Identify each targeted entity using an X.Note: With regard to sectoral actors, in cases where mandatory and voluntary obligations are mixed (e.g. mandatory for one sector, voluntary for another), select "mandatory" as there will be further opportunity to clarify.
+        - _A:_ Not targeted
+        - _Rule:_ `Question 1.1.5 contains: 'Mandatory'`
+    - ❌ **Q1.1.5** · score `0`
+        - _Q:_ With regard to climate-related disclosure, which of the following entities are targeted through this policy tool? Identify each targeted entity using an X.Note: With regard to sectoral actors, in cases where mandatory and voluntary obligations are mixed (e.g. mandatory for one sector, voluntary for another), select "mandatory" as there will be further opportunity to clarify.
+        - _A:_ Not targeted
+        - _Rule:_ `Question 1.1.5 contains: 'Voluntary'`
+
+
+#### [[Implementation]] — 33.33
+
+_Evaluates the extent to which the policy tool is being implemented or enforced, including monitoring systems and capacity to implement._
+
+##### [[Climate-related disclosure — Capacity To Implement]]
+
+weight `0` · score `0` · weighted `0`
+
+- **[[Climate-related disclosure — Capacity To Implement (capacityToImplement)]]** — datapoint `I_CTI_1`, applies: `False`, score `0`
+
+##### [[Climate-related disclosure — Evidence Of Enforcement]]
+
+weight `0.3333` · score `1` · weighted `0.3333333333333333`
+
+- **[[Climate-related disclosure — Evidence Of Enforcement (evidenceOfEnforcement)]]** — datapoint `I_EOE_1`, applies: `True`, score `100`
+    - ✅ **Q1.13** · score `100`
+        - _Q:_ If the case of mandatory rules, is there any evidence that the policy tool has ever been enforced? For example, evidence of regulatory disputes, sanctions, penalties for non-compliance. Select the appropriate response using an X.
+        - _A:_ Yes
+        - _Rule:_ `Question 1.13 contains: 'Yes'`
+
+##### [[Climate-related disclosure — Evidence Of Implementation]]
+
+weight `0.3333` · score `0` · weighted `0`
+
+- **[[Climate-related disclosure — Evidence Of Implementation (evidenceOfImplementation)]]** — datapoint `I_EOI_1`, applies: `False`, score `0`
+    - ❌ **Q1.11** · score `0`
+        - _Q:_ In the case of voluntary rules, is there evidence that this policy tool is being implemented? For example, if follow up regulations are being developed, initiatives are being launched, funding is being allocated, etc.
+
+Select the appropriate response using an X.
+        - _Rule:_ `Question 1.11 contains: 'Yes'`
+
+##### [[Climate-related disclosure — Monitoring Systems]]
+
+weight `0.3333` · score `0` · weighted `0`
+
+- **[[Climate-related disclosure — Monitoring Systems (monitoringSystems)]]** — datapoint `I_MS_1`, applies: `False`, score `0`
+    - ❌ **QI_4** · score `0`
+        - _Q:_ Are there monitoring systems in place to oversee the implementation and/or enforcement of the policy tool, such as periodic reporting requirements or open data and public dashboards? Select the appropriate response using an X.
+        - _Rule:_ `Question 16.2 contains: 'Yes'`
+
+
+#### [[Stringency]] — 78.13
+
+_Measures the mandatory nature of disclosure requirements and enforcement mechanisms_
+
+##### [[Climate-related disclosure — Mandatoriness Of Duties]]
+
+weight `0.5` · score `0.8125` · weighted `0.40625`
+
+- **[[Climate-related disclosure — Certified Offsets (mandatorinessOfDuties)]]** — datapoint `S_DO_4`, applies: `False`, score `0`
+    - ❌ **Q1.25.3** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Does the policy tool recommend or require any of the following? Select all that apply using an X.
+        - _Rule:_ `Question 1.17.2 equal any of: 'Recommended', 'Required' AND Question 1.25.3 contains: 'Recommended'`
+    - ❌ **Q1.25.3** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Does the policy tool recommend or require any of the following? Select all that apply using an X.
+        - _Rule:_ `Question 1.17.2 equal any of: 'Recommended', 'Required' AND Question 1.25.3 contains: 'Required'`
+- **[[Climate-related disclosure — Disclose (mandatorinessOfDuties)]]** — datapoint `S_DE_1`, applies: `False`, score `3`
+    - ✅ **Q1.17.1** · score `1`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.17.1 contains: 'Recommended'`
+    - ✅ **Q1.17.1** · score `2`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.17.1 contains: 'Required'`
+- **[[Climate-related disclosure — Disclose Methodology (mandatorinessOfDuties)]]** — datapoint `S_DTP_9`, applies: `False`, score `0`
+    - ❌ **Q1.50.3** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Does the policy tool recommend or require any of the following? Select all that apply using an X.
+        - _Rule:_ `Question 1.17.7 equal any of: 'Recommended', 'Required' AND Question 1.50.3 contains: 'Recommended'`
+    - ❌ **Q1.50.3** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Does the policy tool recommend or require any of the following? Select all that apply using an X.
+        - _Rule:_ `Question 1.17.7 equal any of: 'Recommended', 'Required' AND Question 1.50.3 contains: 'Required'`
+- **[[Climate-related disclosure — Disclose Offset Purchases (mandatorinessOfDuties)]]** — datapoint `S_DO_2`, applies: `False`, score `0`
+    - ❌ **Q1.25.1** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Does the policy tool recommend or require any of the following? Select all that apply using an X.
+        - _Rule:_ `Question 1.17.2 equal any of: 'Recommended', 'Required' AND Question 1.25.1 contains: 'Recommended'`
+    - ❌ **Q1.25.1** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Does the policy tool recommend or require any of the following? Select all that apply using an X.
+        - _Rule:_ `Question 1.17.2 equal any of: 'Recommended', 'Required' AND Question 1.25.1 contains: 'Required'`
+- **[[Climate-related disclosure — Disclose Offsets (mandatorinessOfDuties)]]** — datapoint `S_DO_1`, applies: `False`, score `3`
+    - ✅ **Q1.17.2** · score `1`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.17.2 contains: 'Recommended'`
+    - ✅ **Q1.17.2** · score `2`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.17.2 contains: 'Required'`
+- **[[Climate-related disclosure — Disclose Physical Risk (mandatorinessOfDuties)]]** — datapoint `S_DR_1`, applies: `False`, score `3`
+    - ✅ **Q1.17.5** · score `1`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.17.5 contains: 'Recommended'`
+    - ✅ **Q1.17.5** · score `2`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.17.5 contains: 'Required'`
+- **[[Climate-related disclosure — Disclose Plans (mandatorinessOfDuties)]]** — datapoint `S_DTP_7`, applies: `False`, score `3`
+    - ✅ **Q1.17.7** · score `1`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.17.7 contains: 'Recommended'`
+    - ✅ **Q1.17.7** · score `2`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.17.7 contains: 'Required'`
+- **[[Climate-related disclosure — Disclose Progress (mandatorinessOfDuties)]]** — datapoint `S_DTP_3`, applies: `False`, score `0`
+    - ❌ **Q1.29.2** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Does the policy tool recommend or require entities disclose their progress in achieving their emissions reductions targets? Select the appropriate response using an X.
+        - _Rule:_ `Question 1.17.3 equal any of: 'Recommended', 'Required' AND Question 1.29.2 contains: 'Recommended'`
+    - ❌ **Q1.29.3** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Does the policy tool recommend or require entities disclose their progress in achieving their emissions reductions targets? Select the appropriate response using an X.
+        - _Rule:_ `Question 1.17.3 equal any of: 'Recommended', 'Required' AND Question 1.29.3 contains: 'Required'`
+- **[[Climate-related disclosure — Disclose Progress Plans (mandatorinessOfDuties)]]** — datapoint `S_DTP_8`, applies: `False`, score `0`
+    - ❌ **Q1.50.2** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Does the policy tool recommend or require any of the following? Select all that apply using an X.
+        - _Rule:_ `Question 1.17.7 equal any of: 'Recommended', 'Required' AND Question 1.50.2 contains: 'Recommended'`
+    - ❌ **Q1.50.2** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Does the policy tool recommend or require any of the following? Select all that apply using an X.
+        - _Rule:_ `Question 1.17.7 equal any of: 'Recommended', 'Required' AND Question 1.50.2 contains: 'Required'`
+- **[[Climate-related disclosure — Disclose Targets (mandatorinessOfDuties)]]** — datapoint `S_DTP_1`, applies: `False`, score `3`
+    - ✅ **Q1.17.3** · score `1`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.17.3 contains: 'Recommended'`
+    - ✅ **Q1.17.3** · score `2`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.17.3 contains: 'Required'`
+- **[[Climate-related disclosure — Disclose Transition Risk (mandatorinessOfDuties)]]** — datapoint `S_DR_4`, applies: `False`, score `3`
+    - ✅ **Q1.17.6** · score `1`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.17.6 contains: 'Recommended'`
+    - ✅ **Q1.17.6** · score `2`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.17.6 contains: 'Required'`
+- **[[Climate-related disclosure — Disclose Verification (mandatorinessOfDuties)]]** — datapoint `S_DO_3`, applies: `False`, score `0`
+    - ❌ **Q1.25.2** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Does the policy tool recommend or require any of the following? Select all that apply using an X.
+        - _Rule:_ `Question 1.17.2 equal any of: 'Recommended', 'Required' AND Question 1.25.2 contains: 'Recommended'`
+    - ❌ **Q1.25.2** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Does the policy tool recommend or require any of the following? Select all that apply using an X.
+        - _Rule:_ `Question 1.17.2 equal any of: 'Recommended', 'Required' AND Question 1.25.2 contains: 'Required'`
+- **[[Climate-related disclosure — Double Materiality Physical (mandatorinessOfDuties)]]** — datapoint `S_DR_2`, applies: `False`, score `0`
+    - ❌ **Q1.42.3** · score `0`
+        - _Q:_ What types of physical risk must be disclosed? Select all that apply using an X.
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.42.3 contains: 'To society' AND Question 1.17.5 contains: 'Recommended'`
+    - ❌ **Q1.42.3** · score `0`
+        - _Q:_ What types of physical risk must be disclosed? Select all that apply using an X.
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.42.3 contains: 'To society' AND Question 1.17.5 contains: 'Required'`
+- **[[Climate-related disclosure — Double Materiality Transition (mandatorinessOfDuties)]]** — datapoint `S_DR_5`, applies: `False`, score `0`
+    - ❌ **Q1.46.3** · score `0`
+        - _Q:_ What types of transition risk must be disclosed? Select all that apply using an X.
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.46.3 contains: 'double materiality' AND Question 1.17.6 contains: 'Recommended'`
+    - ❌ **Q1.46.3** · score `0`
+        - _Q:_ What types of transition risk must be disclosed? Select all that apply using an X.
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.46.3 contains: 'double materiality' AND Question 1.17.6 contains: 'Required'`
+- **[[Climate-related disclosure — Methodologies (mandatorinessOfDuties)]]** — datapoint `S_DE_3`, applies: `False`, score `0`
+    - ❌ **Q1.22.2** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Are entities recommended or required to disclose GHG emissions accounting methodologies or standards? Select the appropriate response using an X.
+        - _Rule:_ `Question 1.17.1 equal any of: 'Recommended', 'Required' AND Question 1.22.2 contains: 'Recommended'`
+    - ❌ **Q1.22.3** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Are entities recommended or required to disclose GHG emissions accounting methodologies or standards? Select the appropriate response using an X.
+        - _Rule:_ `Question 1.17.1 equal any of: 'Recommended', 'Required' AND Question 1.22.3 contains: 'Required'`
+- **[[Climate-related disclosure — Methodologies Physical Risk (mandatorinessOfDuties)]]** — datapoint `S_DR_3`, applies: `False`, score `0`
+    - ❌ **Q1.17.6** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.17.5 equal any of: 'Recommended', 'Required' AND Question 1.17.6 contains: 'Recommended'`
+    - ❌ **Q1.17.6** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.17.5 equal any of: 'Recommended', 'Required' AND Question 1.17.6 contains: 'Required'`
+- **[[Climate-related disclosure — Methodologies Transition Risk (mandatorinessOfDuties)]]** — datapoint `S_DR_6`, applies: `False`, score `0`
+    - ❌ **Q1.49.3** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Does the policy tool recommend or require any of the following? Select all that apply using an X.
+        - _Rule:_ `Question 1.17.6 equal any of: 'Recommended', 'Required' AND Question 1.49.3 contains: 'Recommended'`
+    - ❌ **Q1.49.3** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Does the policy tool recommend or require any of the following? Select all that apply using an X.
+        - _Rule:_ `Question 1.17.6 equal any of: 'Recommended', 'Required' AND Question 1.49.3 contains: 'Required'`
+- **[[Climate-related disclosure — Net Zero Target (mandatorinessOfDuties)]]** — datapoint `S_DTP_2`, applies: `False`, score `0`
+    - ❌ **Q1.28.3** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Which of the following targets or data related to targets does the policy tool request entities disclose? Select all that apply using an X.
+        - _Rule:_ `Question 1.17.3 equal any of: 'Recommended', 'Required' AND Question 1.28.3 contains: 'Recommended'`
+    - ❌ **Q1.28.3** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Which of the following targets or data related to targets does the policy tool request entities disclose? Select all that apply using an X.
+        - _Rule:_ `Question 1.17.3 equal any of: 'Recommended', 'Required' AND Question 1.28.3 contains: 'Required'`
+- **[[Climate-related disclosure — Other Climate Targets (mandatorinessOfDuties)]]** — datapoint `S_DTP_6`, applies: `False`, score `0`
+    - ❌ **Q1.17.4** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.17.3 equal any of: 'Recommended', 'Required' AND Question 1.17.4 contains: 'Recommended'`
+    - ❌ **Q1.17.4** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Question 1.17.3 equal any of: 'Recommended', 'Required' AND Question 1.17.4 contains: 'Required'`
+- **[[Climate-related disclosure — Scope (mandatorinessOfDuties)]]** — datapoint `S_DE_2`, applies: `False`, score `0`
+    - ❌ **Q1.20** · score `0`
+        - _Q:_ What scope of emissions must be disclosed? Select all that apply using an X. Otherwise, leave blank.
+        - _Q:_ What scope of emissions must be disclosed? Select all that apply using an X. Otherwise, leave blank.
+        - _Q:_ What scope of emissions must be disclosed? Select all that apply using an X. Otherwise, leave blank.
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Any of questions 1.20.1, 1.20.2, 1.20.3 contain any of: 'Scope 1', 'Scope 2', 'Relevant or material', 'A specified proportion of coverage', 'All' AND Question 1.17.1 contains: 'Recommended'`
+    - ❌ **Q1.20** · score `0`
+        - _Q:_ What scope of emissions must be disclosed? Select all that apply using an X. Otherwise, leave blank.
+        - _Q:_ What scope of emissions must be disclosed? Select all that apply using an X. Otherwise, leave blank.
+        - _Q:_ What scope of emissions must be disclosed? Select all that apply using an X. Otherwise, leave blank.
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Rule:_ `Any of questions 1.20.1, 1.20.2, 1.20.3 contain any of: 'Scope 1', 'Scope 2', 'Relevant or material', 'A specified proportion of coverage', 'All' AND Question 1.17.1 contains: 'Required'`
+- **[[Climate-related disclosure — Target Scope (mandatorinessOfDuties)]]** — datapoint `S_DTP_4`, applies: `False`, score `0`
+    - ❌ **Q1.31.3** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ If yes, what is the recommended or required scope of emissions to be covered by the disclosed GHG emissions target? Select all that apply using an X.
+        - _Q:_ If yes, what is the recommended or required scope of emissions to be covered by the disclosed GHG emissions target? Select all that apply using an X.
+        - _Q:_ If yes, what is the recommended or required scope of emissions to be covered by the disclosed GHG emissions target? Select all that apply using an X.
+        - _Rule:_ `Question 1.17.3 equal any of: 'Recommended', 'Required' AND Question 1.31.3 contains: 'Recommended' AND Question 1.31.4 contains: 'Recommended' AND Question 1.31.5 contains: 'Recommended'`
+    - ❌ **Q1.31.3** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ If yes, what is the recommended or required scope of emissions to be covered by the disclosed GHG emissions target? Select all that apply using an X.
+        - _Q:_ If yes, what is the recommended or required scope of emissions to be covered by the disclosed GHG emissions target? Select all that apply using an X.
+        - _Q:_ If yes, what is the recommended or required scope of emissions to be covered by the disclosed GHG emissions target? Select all that apply using an X.
+        - _Rule:_ `Question 1.17.3 equal any of: 'Recommended', 'Required' AND Question 1.31.3 contains: 'Required' AND Question 1.31.4 contains: 'Required' AND Question 1.31.5 contains: 'Required'`
+- **[[Climate-related disclosure — Tpv Emissions Inventory (mandatorinessOfDuties)]]** — datapoint `S_DE_4`, applies: `False`, score `0`
+    - ❌ **Q1.23.2** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Does the policy tool recommend or require the GHG emissions inventory be third-party verified? Select the appropriate response using an X.
+        - _Rule:_ `Question 1.17.1 equal any of: 'Recommended', 'Required' AND Question 1.23.2 contains: 'Recommend'`
+    - ❌ **Q1.23.3** · score `0`
+        - _Q:_ Are targeted entities recommended or required to disclose any of the following climate-related information? Select all that apply using an X.
+        - _A:_ Neither recommended nor required
+        - _Q:_ Does the policy tool recommend or require the GHG emissions inventory be third-party verified? Select the appropriate response using an X.
+        - _Rule:_ `Question 1.17.1 equal any of: 'Recommended', 'Required' AND Question 1.23.3 contains: 'Require'`
+
+##### [[Climate-related disclosure — Opt Out Mechanism]]
+
+weight `0.25` · score `1` · weighted `0.25`
+
+- **[[Climate-related disclosure — Opt Out (optOutMechanism)]]** — datapoint `S_2`, applies: `True`, score `1`
+    - ✅ **Q1.7** · score `1`
+        - _Q:_ Can entities for whom compliance with the policy tool is mandatory opt out of the obligation (e.g. comply or explain)? Select the appropriate response using an X.
+        - _A:_ No
+        - _Rule:_ `Question 1.7 equals: 'No'`
+
+##### [[Climate-related disclosure — Sanctions For Non Compliance]]
+
+weight `0.25` · score `0.5` · weighted `0.125`
+
+- **[[Climate-related disclosure — Sanctions (sanctionsForNonCompliance)]]** — datapoint `S_3`, applies: `True`, score `1`
+    - ✅ **Q1.9.1** · score `1`
+        - _Q:_ What are the sanctions for non-compliance? Select all that apply using an X and describe in the next question.
+        - _A:_ Monetary fine
+        - _Rule:_ `Question 1.9.1 contains: 'Monetary fine'`
+
+## Evidence
+
+_Candidate papers ranked across the academic collection using policy text and survey criteria. Retrieval links are not validated relevance, study quality, or evidence of effectiveness._
+
+- [[Assessing the data challenges of climate-related disclosure in European banks a text mining study]] — Banco de Espana, 2023
+- [[Climate Risk Disclosure and Institutional Investors]] — ECGI Working Paper Series in Finance, 2020
+- [[Institutional Investors' Views and Preferences on Climate Risk Disclosure]] — ECGI Working Paper Series in Finance, 2020
+- [[Misplaced expectations from climate disclosure initiatives]] — Nature Climate Change, 2021
+- [[Results of the Second Market Functioning Survey concerning Climate Change - Progress in the Improvement of…]] — Bank of Japan, 2023
+- [[Deconstructing ESG scores how to invest with your own criteria]] — Working paper, 2022
+- [[The carbon premium Correlation or causality Evidence from S&amp;P 500 companies]] — Energy Economics, 2024
+- [[Do sustainable energy policies matter for reducing air pollution]] — Energy Policy, 2020

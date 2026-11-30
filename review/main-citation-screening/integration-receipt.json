@@ -1,0 +1,81 @@
+{
+  "source_sha256": "7f2d10a2c92e0366138f0855fc80781779511d2bc31442cf72a74e5202892119",
+  "all_four_screens_ready": true,
+  "groups": 2285,
+  "occurrences": 2433,
+  "source_states_preserved": true,
+  "identity_splits_preserved": true,
+  "counts": {
+    "eligibility_uncertain": 191,
+    "excluded_scope": 773,
+    "selected_context": 688,
+    "eligible_primary_appraisal_needed": 706,
+    "already_appraised": 75
+  },
+  "count_unit": "source occurrences,not unique studies",
+  "group_disposition_counts": {
+    "eligibility_uncertain": 187,
+    "excluded_scope": 749,
+    "selected_context": 654,
+    "eligible_primary_appraisal_needed": 633,
+    "already_appraised": 62
+  },
+  "lanes": [
+    {
+      "owner": "root",
+      "groups": 572,
+      "occurrences": 611,
+      "hashes_verified": 2,
+      "counts": {
+        "eligibility_uncertain": 81,
+        "excluded_scope": 103,
+        "selected_context": 115,
+        "eligible_primary_appraisal_needed": 257,
+        "already_appraised": 16
+      }
+    },
+    {
+      "owner": "energy_green_claims_literature",
+      "groups": 571,
+      "occurrences": 610,
+      "hashes_verified": 2,
+      "counts": {
+        "eligible_primary_appraisal_needed": 171,
+        "excluded_scope": 219,
+        "selected_context": 136,
+        "eligibility_uncertain": 33,
+        "already_appraised": 12
+      }
+    },
+    {
+      "owner": "corporate_disclosure_literature",
+      "groups": 571,
+      "occurrences": 612,
+      "hashes_verified": 2,
+      "counts": {
+        "excluded_scope": 223,
+        "eligibility_uncertain": 72,
+        "selected_context": 139,
+        "eligible_primary_appraisal_needed": 126,
+        "already_appraised": 11
+      }
+    },
+    {
+      "owner": "financial_pensions_literature",
+      "groups": 571,
+      "occurrences": 600,
+      "hashes_verified": 4,
+      "counts": {
+        "excluded_scope": 204,
+        "selected_context": 264,
+        "eligible_primary_appraisal_needed": 79,
+        "already_appraised": 23,
+        "eligibility_uncertain": 1
+      }
+    }
+  ],
+  "unresolved_reference_aliases": [],
+  "primary_appraisal_complete": false,
+  "citation_closure_complete": false,
+  "note": "Occurrence decisions,not unique studies. Selected context and eligible leads do not import findings. Later primary appraisals/identity adjudications may refine these decisions without mutating the frozen input."
+}

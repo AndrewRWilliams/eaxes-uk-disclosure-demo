@@ -1,0 +1,62 @@
+# UK disclosure ratings: evidence-assessment protocol
+
+Version 1.0, initiated 2026-11-27 before expanded synthesis. Supersedes the three-policy illustration. The prior export is preserved in `superseded-targeted-example/`; its conclusion is not carried into this review.
+
+## Questions and units
+
+Cover every UK policy record with a structured Disclosure domain in the pinned 2025 Oxford dataset: 463, 465, 467, 476, 694, 695, 696, 698, 699. A scored question/answer/rule within a policy/version is the assessment unit; a study family is the independent research unit. Separate (A) recorded-feature validity from (B) substantive adequacy. Oxford's score is a retained input, not an effect size to be estimated or replaced.
+
+Inventory all principles, variables, subvariables, applicability flags, evaluation rules and question details. Preserve the complete raw policy record, all domain fields, nulls and empty rules. Map actual coverage and intended outcomes from dated primary instruments and guidance. The 467 enabling Act and 695 implementing regulations overlap; sourcebook sub-regimes and overlapping corporate mandates require separate incremental attribution. Source descriptions can themselves be evaluated, but assessment of a description is distinguished from an exact scored question.
+
+## Eligibility
+
+Eligible records, available on or before 2026-11-27: primary empirical research and official evaluations/thematic reviews concerning the selected UK policies, their predecessors, or a clearly specified internationally transferable disclosure/assurance/enforcement mechanism. Include financial/user/investor information, quality/comparability, emissions/energy, implementation, consumer behavior, costs, unintended and distributional outcomes. Include relevant legal/regulatory material for recorded-feature verification. Reviews and theory provide context, mechanisms and citation seeds; they do not count as new causal findings. No language/year floor; the main local tracker mainly starts in 2016, so external historical searches are required.
+
+Exclude: substantively unrelated instruments/outcomes; pricing of physical or transition risk with no reporting/disclosure/assurance link; promotional repetition with no original evidence; exact duplicates after recording provenance; documents first available after the cutoff. Keep title/abstract candidates whose relevance is uncertain as `unscreened` or `awaiting_full_text`, not exclusions. Exclusion reasons must identify the eligibility rule. A nonmatch in the reproducible corpus query is a machine triage decision, not a human full-text exclusion.
+
+## Search sources and reproducibility
+
+1. Scan every nonempty row of the original workbook's Papers and New Papers sheets, with all available metadata. Search the entire app paper export separately to check metadata/import drift and retain correction-notice distinctions. No BM25 rank cutoff. Store workbook hash, sheets/headers, row numbers, exact Boolean regex expressions, search counts and every matched record. Incoming queue searches have title/link metadata only when that is all the sheet contains.
+2. External searches: policy names/acronyms and legal instrument identifiers; regime × outcome/method queries; bibliographic metadata services (OpenAlex/Crossref where accessible); publisher/author repositories and working-paper series; official government/regulator evaluations; consumer/marketing and pension/banking sources beyond the tracker. Log successful responses and failures. API failures are coverage gaps; search-engine result-link counts are not database hit totals. Retain response snapshots where licensing/access permits.
+3. Backward/forward chasing: start with directly relevant primary studies, their later versions, material contrary findings and major reviews. Log each seed, cited/citing route, retrieved candidates and eligibility decision. The reference mockup's reviews are discovery-only inputs; their deferred exclusions are re-screened as pending candidates when relevant.
+4. Three independent strand handoffs supply their own logs/records; import after READY markers, preserve source files, harmonize fields and adjudicate important mappings. Production owns full-corpus discovery, deduplication and closure audit, rather than assuming strand completeness.
+
+Each log entry has query/seed, source, date, source response status, returned link/record IDs, pagination/coverage limits and next action. Record first-public and version dates where verified. Years <=2024 are pre-survey-year; 2025 evidence has within-survey-year timing uncertainty unless exact survey cutoff is known; 2026 evidence is post-survey. Do not pretend the November 2026 saved-run timestamp is the survey evidence cutoff.
+
+## Screening, families and extraction
+
+Retain all discovery occurrences. Normalize DOI and title for exact deduplication; manually group working/published versions and official-report editions as families, with reasons and version differences. Distinct studies sharing a policy are not duplicates. Different outcomes from one study are separate evidence records linked to one family. Reviews' summaries do not add independent replications. Citation notices/errata remain distinct document roles and are checked for relevance.
+
+Screen title/abstract, retrieve text, then extract population, intervention/comparator, period, outcome, design, result, uncertainty, limitations and precise locator. State `full_text`, `primary_abstract`, `metadata_only` or `partial_text`. Accessing a PDF is not proof of reading every passage. Tag methods from primary methods passages; inherited method labels are discovery metadata only. Avoid fabricated estimates, numerical certainty or causal direction. A full-text gap can limit confidence without excluding a potentially relevant record.
+
+## Evidence-to-rating assessment
+
+Every assessment stores: policy ID/version → principle → variable/subvariable and exact evaluation/question identifiers → construct → evidence IDs/families/versions/populations/periods → finding/locator → relationship, reasoning and confidence → gap/follow-up. Relationships: `supports`, `challenges`, `qualifies/mixed`, `adds an unscored dimension`, `evidence gap`, `not directly comparable`. Validity and adequacy are separate fields and can disagree. No whole-score invalidation from a null or positive outcome alone.
+
+Directness: `direct UK`, `UK predecessor`, `international analogue`, `framework/context`. Explain population/intervention differences. Confidence is judgement-specific: high requires a tightly matched factual source or strong convergent evidence with low material uncertainty; moderate requires relevant evidence with bounded identification/transfer limitations; low applies to indirect, descriptive, abstract-only, single weak or mixed evidence; unassessed applies to unresolved/unread candidates. Full text does not automatically confer high confidence. Descriptive implementation reviews can strongly support recorded-feature facts while providing low-confidence causal adequacy evidence.
+
+## Fellows lens and gaps
+
+Read the June 2025 IFRS Fellows Concept Paper, §4 printed pp.13–15. Use three organizing lenses: (1) decision-useful information, quality and comparability; (2) institutions, enforcement, assurance and incentives; (3) costs and real effects including distribution and unintended consequences. For every mechanism label whether it was tested, proposed by a source, or inferred by the reviewer. The concept paper is not independent corroboration. Gap records name a missing link, population/outcome/test, likely assessment consequence, tractability and concrete next action. Prioritize by potential to change the assessment, then feasibility; do not rank by mere absence of papers.
+
+## Closure and reporting
+
+No arbitrary paper quota. Closure requires all planned policy/outcome query blocks executed (or explicitly recorded access failures), all retrieved candidates assigned a real screening/retrieval state, all material eligible primary sources extracted or explicitly pending, all included direct studies/major reviews citation-chased, and further chase rounds yielding no new eligible families. A single query or selective chasing does not establish closure. Track coverage per policy/source/outcome/route, version ambiguity and unscreened/awaiting-text counts. If any closure condition remains unmet, label the review as **comprehensive search in progress / coverage incomplete** and expose the unresolved queue and next actions. Never relabel operational gaps as evidence gaps or claim an exhaustive completed review in their presence.
+
+The deliverable remains a usable evidence-assessment product even where the honest research status is incomplete. Browser/data checks validate implementation and accounting, not scientific truth. Canonical repositories/workbook/corpus remain read-only; no deployment or collaborator contact.
+
+## Amendment1: negative-audit discovery,27November2026
+
+A fixed-seed30-record audit of391 machine-triage nonmatches reinstated one comparative carbon-footprint feedback experiment. It tests an information-to-behavior link, with explicit transfer limits to consumer claims; it is not a direct Code evaluation. An additional consumer-feedback/information-provision query was therefore run across the complete workbook and app export, rather than adding only that convenient citation. The initial scan and decisions are preserved under `corpus/initial-scan/`; updated occurrences, candidates and screening states remain separate. This diagnostic sample does not establish recall or exhaustive closure.
+
+## Amendment 2: analogue relevance and separate main routing
+
+The expanded search also returns generic corporate-disclosure, accounting, CSR-performance and bibliometric work. A citation or keyword is insufficient for empirical inclusion: record a specific bridge to a selected information, assurance, enforcement, implementation or outcome construct. Climate/environmental reporting analogues can test such a bridge; ordinary risk pricing, general business performance, generic governance or unrelated reporting regimes do not automatically become evidence for these nine policies. Retain uncertain bridge/eligibility cases for inspection rather than treating absence of an abstract as an exclusion. Reviews remain citation seeds/context, not extra independent empirical replications. This operationalizes the original relevance rule; it does not impose a paper quota or a favorable-result requirement.
+
+The corporate-to-main routed list is reconciled separately. A strand's exclusion from its assigned UK corporate-reporting remit is not an overall exclusion. `corpus/routed-main-reconciliation.json` preserves the original disposition, main eligibility/family judgement, successful public retrievals, unresolved identity/appraisal and actual failures. Local-catalogue searches by title/filename and DOI do not establish absence from all possible personal files.
+
+## Amendment3: matched constructs and contextual criterion comparisons
+
+A related study is not automatically evidence about the actor or feature in the saved question. The authority-capacity item I_CTI_1 concerns the implementing authority; preparer staffing, company IT and trustee scenario-model skills are not direct measures of that answer. Likewise, fund-label comprehension, portfolio alignment, corporate transition plans and broader assurance are not identical to every climate-finance/ inventory-method item. The separate reviewer layer therefore records `criterion_ids` for matched constructs and `contextual_criterion_ids` for related comparator questions, with a `mapping_note`. The page labels contextual links explicitly; coverage counts include overlap and do not imply answer validation. Original raw records and strand appraisals remain intact.
+
+Primary PDF availability is checked for actual content. Front matter without empirical chapters remains partial access. Inconsistent publication headers/body dates remain unresolved eligibility/identity issues, not silently accepted historical evidence. Narrative/bibliometric reviews, editorials and normative proposals remain discovery/framework sources rather than extra independent empirical replications. Full-text reading scope and extraction locators are stated; no claim of having appraised every appendix follows from a downloaded file.

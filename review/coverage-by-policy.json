@@ -1,0 +1,298 @@
+[
+  {
+    "policy_id": 463,
+    "criterion_blocks": 55,
+    "mapped_blocks": 24,
+    "matched_construct_blocks": 21,
+    "contextual_comparator_blocks": 19,
+    "assessment_links": 146,
+    "source_families": 143,
+    "directness": {
+      "direct UK": 15,
+      "UK predecessor": 8,
+      "framework/context": 28,
+      "international analogue": 95
+    },
+    "outcomes": {
+      "information quality": 101,
+      "implementation / enforcement": 39,
+      "policy design / coverage": 18,
+      "costs / unintended effects": 21,
+      "financial / investor outcomes": 39,
+      "real emissions / energy": 11,
+      "assurance / credibility": 20,
+      "consumer comprehension / behavior": 3,
+      "nonfinancial performance ratings": 1,
+      "review methods / coverage": 1
+    },
+    "text_access": {
+      "full_text": 111,
+      "partial_text": 28,
+      "primary_abstract": 8
+    },
+    "closure": "incomplete: see strand/source screening and citation queues",
+    "note": "Counts are mapped records/families, not effect sizes or proof of exhaustive outcome coverage. Shared families are not independent across policies."
+  },
+  {
+    "policy_id": 465,
+    "criterion_blocks": 55,
+    "mapped_blocks": 14,
+    "matched_construct_blocks": 11,
+    "contextual_comparator_blocks": 6,
+    "assessment_links": 56,
+    "source_families": 50,
+    "directness": {
+      "direct UK": 9,
+      "framework/context": 15,
+      "international analogue": 30,
+      "UK predecessor": 2
+    },
+    "outcomes": {
+      "policy design / coverage": 3,
+      "implementation / enforcement": 11,
+      "information quality": 34,
+      "methods / version history": 3,
+      "consumer comprehension / behavior": 24,
+      "costs / unintended effects": 8,
+      "assurance / credibility": 6,
+      "real emissions / energy": 1,
+      "financial / investor outcomes": 1
+    },
+    "text_access": {
+      "full_text": 27,
+      "partial_text": 25,
+      "primary_abstract": 4
+    },
+    "closure": "incomplete: see strand/source screening and citation queues",
+    "note": "Counts are mapped records/families, not effect sizes or proof of exhaustive outcome coverage. Shared families are not independent across policies."
+  },
+  {
+    "policy_id": 467,
+    "criterion_blocks": 55,
+    "mapped_blocks": 23,
+    "matched_construct_blocks": 20,
+    "contextual_comparator_blocks": 19,
+    "assessment_links": 118,
+    "source_families": 116,
+    "directness": {
+      "direct UK": 20,
+      "UK predecessor": 12,
+      "international analogue": 52,
+      "framework/context": 34
+    },
+    "outcomes": {
+      "information quality": 68,
+      "implementation / enforcement": 45,
+      "costs / unintended effects": 27,
+      "financial / investor outcomes": 21,
+      "policy design / coverage": 17,
+      "assurance / credibility": 17,
+      "real emissions / energy": 8,
+      "methods / version history": 1,
+      "review methods / coverage": 1
+    },
+    "text_access": {
+      "full_text": 94,
+      "partial_text": 20,
+      "primary_abstract": 5
+    },
+    "closure": "incomplete: see strand/source screening and citation queues",
+    "note": "Counts are mapped records/families, not effect sizes or proof of exhaustive outcome coverage. Shared families are not independent across policies."
+  },
+  {
+    "policy_id": 476,
+    "criterion_blocks": 55,
+    "mapped_blocks": 23,
+    "matched_construct_blocks": 21,
+    "contextual_comparator_blocks": 20,
+    "assessment_links": 122,
+    "source_families": 116,
+    "directness": {
+      "direct UK": 16,
+      "UK predecessor": 3,
+      "framework/context": 33,
+      "international analogue": 70
+    },
+    "outcomes": {
+      "information quality": 85,
+      "implementation / enforcement": 46,
+      "costs / unintended effects": 16,
+      "financial / investor outcomes": 33,
+      "real emissions / energy": 5,
+      "policy design / coverage": 12,
+      "nonfinancial performance ratings": 1,
+      "review methods / coverage": 1,
+      "assurance / credibility": 15
+    },
+    "text_access": {
+      "full_text": 90,
+      "partial_text": 27,
+      "primary_abstract": 6
+    },
+    "closure": "incomplete: see strand/source screening and citation queues",
+    "note": "Counts are mapped records/families, not effect sizes or proof of exhaustive outcome coverage. Shared families are not independent across policies."
+  },
+  {
+    "policy_id": 694,
+    "criterion_blocks": 55,
+    "mapped_blocks": 27,
+    "matched_construct_blocks": 26,
+    "contextual_comparator_blocks": 13,
+    "assessment_links": 192,
+    "source_families": 182,
+    "directness": {
+      "UK predecessor": 43,
+      "direct UK": 16,
+      "international analogue": 73,
+      "framework/context": 60
+    },
+    "outcomes": {
+      "financial / investor outcomes": 54,
+      "real emissions / energy": 26,
+      "methods / version history": 1,
+      "information quality": 120,
+      "implementation / enforcement": 27,
+      "costs / unintended effects": 25,
+      "assurance / credibility": 23,
+      "environmental performance (measure unverified)": 1,
+      "policy design / coverage": 13,
+      "nonfinancial performance ratings": 1
+    },
+    "text_access": {
+      "full_text": 138,
+      "primary_abstract": 33,
+      "partial_text": 22
+    },
+    "closure": "incomplete: see strand/source screening and citation queues",
+    "note": "Counts are mapped records/families, not effect sizes or proof of exhaustive outcome coverage. Shared families are not independent across policies."
+  },
+  {
+    "policy_id": 695,
+    "criterion_blocks": 55,
+    "mapped_blocks": 23,
+    "matched_construct_blocks": 20,
+    "contextual_comparator_blocks": 19,
+    "assessment_links": 118,
+    "source_families": 116,
+    "directness": {
+      "direct UK": 20,
+      "UK predecessor": 12,
+      "international analogue": 52,
+      "framework/context": 34
+    },
+    "outcomes": {
+      "information quality": 68,
+      "implementation / enforcement": 45,
+      "costs / unintended effects": 27,
+      "financial / investor outcomes": 21,
+      "policy design / coverage": 17,
+      "assurance / credibility": 17,
+      "real emissions / energy": 8,
+      "methods / version history": 1,
+      "review methods / coverage": 1
+    },
+    "text_access": {
+      "full_text": 94,
+      "partial_text": 20,
+      "primary_abstract": 5
+    },
+    "closure": "incomplete: see strand/source screening and citation queues",
+    "note": "Counts are mapped records/families, not effect sizes or proof of exhaustive outcome coverage. Shared families are not independent across policies."
+  },
+  {
+    "policy_id": 696,
+    "criterion_blocks": 55,
+    "mapped_blocks": 8,
+    "matched_construct_blocks": 6,
+    "contextual_comparator_blocks": 6,
+    "assessment_links": 27,
+    "source_families": 19,
+    "directness": {
+      "direct UK": 14,
+      "framework/context": 8,
+      "international analogue": 5
+    },
+    "outcomes": {
+      "policy design / coverage": 4,
+      "implementation / enforcement": 15,
+      "real emissions / energy": 5,
+      "costs / unintended effects": 5,
+      "methods / version history": 1,
+      "information quality": 4
+    },
+    "text_access": {
+      "partial_text": 8,
+      "full_text": 17,
+      "primary_abstract": 2
+    },
+    "closure": "incomplete: see strand/source screening and citation queues",
+    "note": "Counts are mapped records/families, not effect sizes or proof of exhaustive outcome coverage. Shared families are not independent across policies."
+  },
+  {
+    "policy_id": 698,
+    "criterion_blocks": 55,
+    "mapped_blocks": 21,
+    "matched_construct_blocks": 19,
+    "contextual_comparator_blocks": 13,
+    "assessment_links": 125,
+    "source_families": 113,
+    "directness": {
+      "direct UK": 10,
+      "UK predecessor": 44,
+      "framework/context": 34,
+      "international analogue": 37
+    },
+    "outcomes": {
+      "real emissions / energy": 26,
+      "information quality": 66,
+      "implementation / enforcement": 22,
+      "costs / unintended effects": 26,
+      "methods / version history": 2,
+      "financial / investor outcomes": 34,
+      "assurance / credibility": 18,
+      "environmental performance (measure unverified)": 1,
+      "nonfinancial performance ratings": 1,
+      "policy design / coverage": 2
+    },
+    "text_access": {
+      "full_text": 91,
+      "primary_abstract": 19,
+      "partial_text": 16
+    },
+    "closure": "incomplete: see strand/source screening and citation queues",
+    "note": "Counts are mapped records/families, not effect sizes or proof of exhaustive outcome coverage. Shared families are not independent across policies."
+  },
+  {
+    "policy_id": 699,
+    "criterion_blocks": 55,
+    "mapped_blocks": 26,
+    "matched_construct_blocks": 26,
+    "contextual_comparator_blocks": 14,
+    "assessment_links": 159,
+    "source_families": 151,
+    "directness": {
+      "UK predecessor": 40,
+      "direct UK": 7,
+      "international analogue": 66,
+      "framework/context": 46
+    },
+    "outcomes": {
+      "financial / investor outcomes": 48,
+      "real emissions / energy": 22,
+      "methods / version history": 1,
+      "information quality": 94,
+      "implementation / enforcement": 25,
+      "costs / unintended effects": 24,
+      "assurance / credibility": 16,
+      "policy design / coverage": 13,
+      "nonfinancial performance ratings": 2
+    },
+    "text_access": {
+      "full_text": 114,
+      "primary_abstract": 24,
+      "partial_text": 21
+    },
+    "closure": "incomplete: see strand/source screening and citation queues",
+    "note": "Counts are mapped records/families, not effect sizes or proof of exhaustive outcome coverage. Shared families are not independent across policies."
+  }
+]

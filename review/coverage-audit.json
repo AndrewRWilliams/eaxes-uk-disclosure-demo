@@ -1,0 +1,1306 @@
+{
+  "label": "Comprehensive search in progress · coverage incomplete",
+  "short_reason": "The full local corpus has been searched. Defined strand inventories are count-retrieved; eligibility, source/version access and further citation closure remain separately accounted for.",
+  "description": "This is an evidence assessment of all nine selected Oxford records, with an unfinished exhaustive-review workflow. It is not a closed systematic review. No paper quota or inherited targeted-case conclusion determines the findings. API budget failures and pending appraisals are operational/research tasks, not proof of absent evidence.",
+  "counts": [
+    {
+      "label": "Categorized workbook rows scanned",
+      "value": 9833
+    },
+    {
+      "label": "Incoming queue rows scanned",
+      "value": 23425
+    },
+    {
+      "label": "App-export records checked separately",
+      "value": 9772
+    },
+    {
+      "label": "Matched local occurrences",
+      "value": 1276
+    },
+    {
+      "label": "Normalized-title local candidates",
+      "value": 655
+    },
+    {
+      "label": "Local candidate states",
+      "value": "excluded_at_title_abstract: 162; machine_triage_nonmatch: 390; included_source_family: 38; awaiting_full_text: 57; retrieved_page_identity_or_access_pending: 3; included_primary_abstract_full_appraisal_pending: 4; context_discovery_no_new_independent_finding: 1"
+    },
+    {
+      "label": "Citation occurrences retained",
+      "value": 2433
+    },
+    {
+      "label": "Initial citation triage states (see reconciled ledger)",
+      "value": "awaiting_first_public_date_verification: 13; unscreened: 1520; machine_triage_nonmatch: 900"
+    },
+    {
+      "label": "Corporate-to-main routed candidates",
+      "value": 216
+    },
+    {
+      "label": "Routed candidate states",
+      "value": "included_primary_abstract_full_appraisal_pending: 7; included_source_family: 50; included_reference_only_appraisal_pending: 2; unscreened_primary_retrieval_pending: 28; awaiting_full_text: 95; secondary_or_framework_discovery_only: 29; excluded_at_title_abstract: 4; identity_and_first_date_unverified: 1"
+    },
+    {
+      "label": "Earlier review reference occurrences",
+      "value": 101
+    },
+    {
+      "label": "Citation discovery groups manually screened",
+      "value": 2285
+    },
+    {
+      "label": "Citation source occurrences manually screened",
+      "value": 2433
+    },
+    {
+      "label": "Manual citation group dispositions (not studies)",
+      "value": "eligibility_uncertain: 187; excluded_scope: 749; selected_context: 654; eligible_primary_appraisal_needed: 633; already_appraised: 62"
+    },
+    {
+      "label": "Production-lane public-route attempts",
+      "value": 357
+    },
+    {
+      "label": "Production-lane retrieved PDFs (documents)",
+      "value": 32
+    },
+    {
+      "label": "Production-lane PDFs not yet linked to an appraisal",
+      "value": 29
+    }
+  ],
+  "count_note": "Rows overlap between workbook and app; do not sum them as unique papers. Normalized-title candidates are not deduplicated study families. Citation occurrences overlap seeds and sources. Source families, extracted findings and criterion links have separate totals.",
+  "conditions": [
+    {
+      "name": "All nine Oxford records and criteria inventoried",
+      "status": "complete",
+      "detail": "Nine complete original records;495 criterion blocks;658 evaluations; nulls and separate totals retained."
+    },
+    {
+      "name": "Entire local corpus and incoming queue searched",
+      "status": "complete",
+      "detail": "All nonempty workbook rows and app-export records scanned with retained exact expressions and hashes, without rank cutoff."
+    },
+    {
+      "name": "Independent strand handoffs",
+      "status": "complete",
+      "detail": "corporate-reporting: READY; financial-pensions: READY; energy-green-claims: READY"
+    },
+    {
+      "name": "Initial retained citation title/abstract screening",
+      "status": "complete",
+      "detail": "All four sealed screens:2,285discovery groups/2,433source occurrences. Exact IDs,original machine states,version limits and source-identity splits retained. This is not full-primary appraisal or citation saturation."
+    },
+    {
+      "name": "Defined broad strand inventory retrieval",
+      "status": "complete",
+      "detail": "All planned broad strand inventories are count-retrieved: corporate147/5,160/94/1,721, energy ESOS366 and UK-audit2,992 plus its other defined branches, and all five financial forward branches. CHL forward inventory reaches1,577. These are retrieval counts, not eligibility or saturation. Native subscription-database access and the earlier main Hahn metadata-query failures are separate recorded limits."
+    },
+    {
+      "name": "Primary appraisal and screening",
+      "status": "incomplete",
+      "detail": "Included claims state text access and locators. Metadata-only/abstract candidates and available-but-unappraised sources remain distinct from exclusions."
+    },
+    {
+      "name": "Backward/forward citation closure",
+      "status": "incomplete",
+      "detail": "All2,285frozen groups/2,433occurrences have initial manual decisions. Subsequent primary appraisal, uncertainty resolution and citation saturation remain open."
+    },
+    {
+      "name": "Main cross-policy route reconciliation",
+      "status": "incomplete",
+      "detail": "Routed records reconciled against current families/access. Remaining required UK and material mechanism reads are distinguished from contextual discovery; availability does not impose inclusion. Strand-only exclusions are not overall exclusions."
+    }
+  ],
+  "unresolved": [
+    {
+      "task": "Resolve necessary source/identity and database coverage gaps",
+      "reason": "Defined broad strand inventories are retrieved. Earlier API failures remain in historical logs, not current reset blockers. Subscription database probes were unavailable; main Hahn metadata requests and retained discovery identities have bounded unresolved coverage.",
+      "next_action": "Use retained primary/reference lists and exact repository routes for material UK/predecessor and specified mechanism candidates; preserve unscreened/uncertain states and actual request failures. No absence claim follows from unavailable database access."
+    },
+    {
+      "task": "Screen and appraise retained corpus/citation candidates",
+      "reason": "Full metadata search and source retrieval do not equal a completed eligibility/appraisal judgement.",
+      "next_action": "Use ledger IDs, inspect primary methods/results, deduplicate against included families and record real eligibility decisions."
+    },
+    {
+      "task": "Resolve full-text and version access",
+      "reason": "Some relevant studies remain abstract-only or have working/published versions without a verified full-text comparison.",
+      "next_action": "Follow each strand’s awaiting_full_text and version ledger; obtain author copies and verify methods/uncertainty before changing confidence."
+    },
+    {
+      "task": "CR-OA-0087 · Moral Hazard and the Market-Based Method: Does Using Renewable Energy Attributes in Emissions Reporting Affect Corporate Emissions Performance?",
+      "reason": "Exact title/DOI reconciled with version-specific extracted findings. Consult primary appraisal, confidence and limits.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0148 · Mandatory Climate-Related Disclosure Regulation and Firms’ Cost of Equity Capital: International Evidence",
+      "reason": "Exact title/DOI reconciled with version-specific extracted findings. Consult primary appraisal, confidence and limits.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0149 · Mandatory Climate-Related Disclosure Regulation and Firms’ Cost of Equity Capital: International Evidence",
+      "reason": "Exact title/DOI reconciled with version-specific extracted findings. Consult primary appraisal, confidence and limits.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0171 · Measuring Climate Disclosure Credibility: Symbolic Versus Substantive Reporting Under TCFD in G7 Economies",
+      "reason": "Exact title/DOI reconciled with version-specific extracted findings. Consult primary appraisal, confidence and limits.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0379 · Organizations, Climate Change, and Transparency: Reviewing the Literature on Carbon Disclosure",
+      "reason": "Bibliographic source family exists but no finding is extracted; this is not completed primary appraisal.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0407 · ESG Regulation Across the Globe: Does ESG Regulation Pay Off?",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0416 · Organizations, Climate Change, and Transparency: Reviewing the Literature on Carbon Disclosure",
+      "reason": "Bibliographic source family exists but no finding is extracted; this is not completed primary appraisal.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0443 · Does Governance Quality Matter? A Contingency Perspective on Climate‐Related Financial Disclosure and Firm Performance in G7 Countries",
+      "reason": "Exact title/DOI reconciled with version-specific extracted findings. Consult primary appraisal, confidence and limits.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0548 · Finance, climate-change and radical uncertainty: Towards a precautionary approach to financial policy",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0574 · Finance actors and climate-related disclosure regulation",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0578 · Finance Actors and Climate-Related Disclosure Regulation: Logic, Limits and Emerging Accountability",
+      "reason": "No adequate abstract in discovery metadata; eligibility/primary appraisal pending. Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1481 · Financial accounting and the natural environment: the case of climate change",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-2089 · Climate-Related Regulations and Financial Markets: A Meta-Analytic Literature Review",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0002 · Hiding greenhouse gas emissions in the cloud",
+      "reason": "No adequate abstract in discovery metadata; eligibility/primary appraisal pending. Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0015 · The multiverse of non-financial reporting regulation",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0018 · Limitations of linear GHG Protocol carbon reporting in achieving circular progress",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0028 · Resolving regional differences in environmental, social and governance disclosure with a global standard for jurisdictional requirements",
+      "reason": "Secondary policy/framework explainer. Cover,2022–2023regional context and recommendations read; no original identified treatment or counterfactual.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0029 · The unusual suspects: are well-meaning environmental stakeholders and institutions undercutting the contributions that companies can make to fighting climate change?",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0061 · Determinants of Corporate Carbon Disclosure: A Systematic Framework and Agenda for Future Research",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0076 · De aanbodzijde van ESG-assurance",
+      "reason": "ESG-assurance provider literature review;2016–May2022extension27studies. Primarymethodp66/summaryp70 inspected. Secondary synthesis, not an independent assurance outcome test.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0098 · Towards a unified carbon accounting landscape",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0101 · Comparative environmental disclosure practices: evidence from the UK and the USA",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0103 · What Can We Glean from the Past Seven Decades of Voluntary Carbon Emissions Disclosure Research?",
+      "reason": "Scopus bibliometric/content/network map745publications; citation/popularity patterns do not identify effects of UK disclosure.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0105 · Rapportering etter ESRS E1 i bygg- og anleggsbransjen: beslutningsnytte i et modellbasert regnskap",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0125 · A “Conveyor Belt” From International Standards to Domestic Regulation? Evidence From the International Political Economy of Net Zero Governance",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0128 · Company law’s backgrounded relevance to climate change mitigation",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0132 · Guardians of Truth: How to Ensure the Accuracy of ESG Information",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0134 · A dynamic framework to align company climate reporting and action with global climate targets",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0147 · Environmental, Social, and Governance Information Disclosure: Who Discloses Wins?",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0158 · Nordic TCFD workshop: Key takeaways and recommendations",
+      "reason": "2020webinars/spring2021Nordic workshop recommend data standardization, guidance and public facilitation. Stakeholder recommendations are not a measured policy effect.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0163 · Climate Change Accountability, Including TCFD in the Nordic Arctic Countries",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0176 · Corporate Governance and Climate Change: Smoothing Temporal Dissonance to a Phased Approach",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0177 · Constructing global climate-related risk reporting: Organizing dissonance in the Task Force on Climate-related Financial Disclosures (TCFD)",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0180 · EU and British corporate sustainability reporting from a materialistic perspective",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0182 · Climate-related Financial Risks: Considering an Emerging Framework for Assessment and Disclosure in a Regulatory Perspective",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0185 · Exploration of Mandatory ESG Disclosure Regulations: Comparative Insights from the EU, UK, and China, and Their Implications for California's SB253 and SB261",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0188 · Corporate Governance and Climate Change: Smoothing Temporal Dissonance to a Phased Approach",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0191 · A new measure of environmental reporting practice based on the recommendations of the Task Force on Climate-related Financial Disclosures",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0192 · Conceptual perspectives on climate risk disclosures for businesses and public sector",
+      "reason": "Conceptual/literature-based public-good/systemic-risk framework. Primary cover datesDecember2025; not a counterfactual effect study.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0193 · The Legal and Financial Intersection of ESG-Driven Investments",
+      "reason": "No adequate abstract in discovery metadata; eligibility/primary appraisal pending. Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0201 · The Role of Environmental Accounting in Mitigating Climate Change: ESG Disclosures and Effective Reporting—A Systematic Literature Review",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0212 · Developing robust accounting models for quantifying scope 3 emissions and climate-related liabilities in energy-intensive corporate value chains",
+      "reason": "Primary header says2019, while body discussesIFRSS2/CSRD and later sources. This is not coherent evidence of2019availability. Methods identify named industrial scenarios but sampling/validation cannot be trusted as an eligible dated estimate without resolution.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0213 · Principles and guidance on climate risk disclosure for businesses",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0220 · A Literature Study on the Impact of ESG Information Disclosure Quality on the Value of Listed Companies",
+      "reason": "Narrative ESG disclosure/value review; no original regulatory outcome estimate; broad positive language does not establish net benefits or selected UK effects.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0230 · Institutional Isomorphism And ESG Signalling: A Cross-National Examination Of Strategic Conformity In Sustainability Narratives",
+      "reason": "Expert-opinion institutional/signaling narrative. Full text has comparative tables but no identifiable sample-selection, data sources or reproducible empirical methods. Do not extract its percentages as observed effects.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0241 · Pelaporan Keberlanjutan : Standar dan Pengungkapan (Systematice Literature Review)",
+      "reason": "Thirty-article sustainability-reporting standards review; no independent test of selected UK-policy effect.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0245 · Pengungkapan terkait Iklim: Teori dan Masa Depan",
+      "reason": "July2026bibliometric52document mapping of theories/trends. Keyword co-occurrence is not evidence of real effects.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0258 · Informações Financeiras sobre os Riscos Relacionados ao Clima: Uma Revisão Sistemática",
+      "reason": "WoS/Scopus55article systematic/bibliometric review; indicators/quality/regulation gaps are secondary propositions, not additional original estimates.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0259 · What Sustainability Disclosures Disclose",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0261 · Net-Zero or Net-Illusion? Corporate Climate Disclosures and the Political Economy of Greenwashing",
+      "reason": "Theory-led net-zero/greenwashing conceptual review; distinguish normative accountability arguments from measured policy effects.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0267 · Rethinking complementarity: The co‐evolution of public and private governance in corporate climate disclosure",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0268 · Accounting for climate-related transition risk : Analysis of reporting in European energy firms",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0279 · Sustainability data in real estate: Catalyst for future growth in the age of AI",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0305 · Sustainability Report Assurance in Finland and the United Kingdom",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0326 · Climate risk disclosures and global sustainability initiatives: A conceptual analysis and agenda for future research",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0327 · Application of text mining to the analysis of climate-related disclosures",
+      "reason": "No adequate abstract in discovery metadata; eligibility/primary appraisal pending. Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0333 · Convergence Without Equivalence: UK Sustainability Reporting Standards, the Amended CSRD and the Revised ESRS after the 2026 Simplification Package",
+      "reason": "No adequate abstract in discovery metadata; eligibility/primary appraisal pending. Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0335 · Corporate Reporting in the Governance of Climate Transition: Framing agency in a financialized world",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0365 · Determinants of carbon financial accounting and carbon disclosure practices : an exploratory study on firms affected under emission trading schemes : a thesis presented in fulfilment of the requirements for the degree of Doctor of Philosophy in Accountancy at Massey University, (Albany), New Zealand",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0371 · Corporate Greenhouse Gas Emissions’ Data and the Urgent Need for a Science-Led Just Transition: Introduction to a Thematic Symposium",
+      "reason": "No adequate abstract in discovery metadata; eligibility/primary appraisal pending. Thematic-symposium editorial, not an independent empirical study. Its measurement and just-transition concerns are discovery/context.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0373 · Mandatory greenhouse gas emissions reporting and firm environmental litigation risk",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0385 · Climate change and business accountability, empirical evidence on the roles of environmental strategy and environmental accounting",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0387 · A critical review of environmental, social and governance (ESG) disclosure practices and their environmental implications",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0390 · Exploring Carbon Disclosure Research for Future Research Agenda: A Bibliometric Analysis",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0393 · A systematic review of corporate carbon accounting and disclosure practices: Charting the path to carbon neutrality",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0395 · What do we know about carbon disclosure? A bibliometric analysis",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0403 · Corporate Strategy for Quality GHG Emissions Disclosure: A Systematic Review",
+      "reason": "2026systematic review128studies, drivers/barriers/enablers/outcomes taxonomy; does not provide an independent estimate or justify universal-benefit conclusions.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0404 · ESG PERFORMANCE AND CARBON DISCLOSURE EFFECTIVENESS: INSIGHTS FROM A SYSTEMATIC REVIEW OF CARBON EMISSION INTENSITY STUDIES",
+      "reason": "Review of60studies mixes ESG practices/disclosure and emission intensity. Directional vote percentages are not pooled treatment effects or UK-regime estimates.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0432 · Financial economics of the transition to a low-carbon economy",
+      "reason": "The23-page public PDF contains front matter, introductory material and authorship forms. Contents list empirical chapters throughp122 that are absent. A successfulPDF download is not access to those chapters.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0440 · DETERMINANTS OF CLIMATE-RELATED FINANCIAL DISCLOSURE: CONCEPTUAL ANALYSIS",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0441 · Climate-Related Financial Disclosures: A Theory-Driven Integrated Review in the IFRS S1 and S2 Era",
+      "reason": "Theory-driven integrative CRD review2010–2025. Full text explicitly calls long-term IFRS causal effects premature. No original causal evaluation.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0446 · Regulations as a Driver of Sustainable Finance",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0455 · A Survey of Climate Change Law in the United Kingdom",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0458 · Climate Change Reporting Aligned with the TCFD Framework: A Bibliometric Mapping",
+      "reason": "TCFD bibliometric map; research volume and keyword shift toISSB do not identify information quality or policy effects.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0469 · 〈研究ノート〉 文献解題 Accounting for Climate : Integrating Climate-related Matters into Financial Reporting (CDSB Guidance）(その1）",
+      "reason": "No adequate abstract in discovery metadata; eligibility/primary appraisal pending. Japanese research-note exposition ofCDSB Accounting for Climate guidance; commentary, not original policy evaluation.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0504 · Disclosure Regulation and Sustainability",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0531 · EXPLORING THE SIGNIFICANCE OF DUTY OF CARE IN CORPORATE CLIMATE LITIGATION",
+      "reason": "Comparative doctrinal duty-of-care/corporate-litigation article, not an empirical disclosure-effect test. Legal claims require original judgments/instruments; does not establish actual compliance/enforcement effectiveness.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0549 · Mandatory disclosure is key to address climate risks",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0550 · A bibliometric analysis of evolving trends in climate change and accounting research",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0569 · Climate Change Reporting and Due Diligence: Frontiers of Corporate Climate Responsibility",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0572 · Enhancing the value of adaptation reporting as a driver for action: lessons from the UK",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0582 · Climate-related disclosures",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0583 · Earth system disruption, legal development and the company: a UK perspective",
+      "reason": "UK company-law/Earth-system normative analysis proposing duties,due diligence,training and accountability reforms. Proposed inadequacy of piecemeal disclosure is a legal argument, not an identified causal emissions finding.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0612 · ClientEarth v Shell plc and the (Un)Suitability of UK Company Law and Litigation to Pursue Climate-Related Goals",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0633 · ANALYSIS OF IMPACT OF CLIMATE-RELATED DISCLOSURE ON FINANCIAL REPORTING",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0665 · Exploration of small and medium entities' actions on sustainability practices and their implications for a greener economy",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0674 · Climate Change Adaptation in the Port Industry: Evaluating Evidence of Implemented Adaptation Using a National Adaptation Inventory",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0728 · Who cares wins? ESG, power, and the climate politics of corporate landlordism",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0784 · A comparative analysis of green financial policy output in OECD countries",
+      "reason": "Descriptive OECD green-finance policy-output inventory136policies/29countries+EU2001–2019. Policy count/density is not an estimate of disclosure stringency or effectiveness; primaryconclusionPDFpp10–11.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0787 · An Examination of Assurance Practices on Carbon Emission Disclosures: Evidence From Italy and Spain",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0810 · Civil society as a quasi‐regulator: Coordination in financial regulation on climate change",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0833 · Assessing the regulatory framework of financial institutions in Canada in the context of international climate risk management practices and Canadian net zero emission targets",
+      "reason": "Canadian legal/regulatory framework assessment. Selected institutional analysis and proposed improvements, not an identified UK or Canadian disclosure effect.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0872 · IFRS S2 Climate‐Related Metrics Disclosure: The Role of Sustainability Committee, External Assurance, and National Human Development",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0914 · Accounting for systemic complexity in the assessment of climate risk",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0960 · Essays on Corporate Climate Risk Disclosures",
+      "reason": "Exact title/DOI reconciled with version-specific extracted findings. Consult primary appraisal, confidence and limits.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1030 · Corporate net zero pledges: a triumph of private climate regulation or more greenwash?",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1037 · Climate change financial disclosure normalization: does one size fit all?",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1085 · Corporate ESG reporting quantity, quality and performance: Where to now for environmental policy and practice?",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1096 · Climate-related financial policy index: A composite index to compare the engagement in green financial policymaking at the global level",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1162 · Global investor responses to the International Sustainability Standards Board draft sustainability and climate-change standards: sites of dissonance or consensus",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1192 · Carbon Leakage, Consumption, and Trade",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1194 · Determinants of companies' commitment to climate change: Evidence based on European listed companies",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1207 · Taming Unsustainable Finance: The Perils of Modern Risk Management",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1225 · Determining an Effective Regulatory Framework for Businesses to Report on the Environment, Climate, and Human Rights",
+      "reason": "No adequate abstract in discovery metadata; eligibility/primary appraisal pending. Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1234 · Investor‐ versus Multi‐stakeholder Orientation: The Influence of CSR Framework Adoption on Information Asymmetry",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1277 · How do Climate Change Strategy Disclosure and Investment Horizon Jointly Influence Investor Judgments?",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1301 · Comprehensive Approach to Relevant and Reliable Reporting in Europe: A Dream Impossible?",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1327 · Enabling Full Supply Chain Corporate Responsibility: Scope 3 Emissions Targets for Ambitious Climate Change Mitigation",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1382 · Shareholder Activism on Climate Issues: The Role of Framing and Stakeholder Systems",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1452 · Climate Disclosure Line-Drawing & Securities Regulation",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1647 · Adaptive framing of sustainability in CEO letters",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1671 · Drivers of Scope 3 Emissions Disclosure Quality—CDP Analysis",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1808 · When does decarbonization pay? Mapping elasticity and climate information capabilities in the corporate transition",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1862 · Decarbonization Measures: A Real Effect or Just a Declaration? An Assessment of Oil and Gas Companies’ Progress towards Carbon Neutrality",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1896 · Integrating climate considerations into EU stock exchange listing regimes: reform pathways and the potential role of the Capital Markets Union",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-1908 · Academics and policymakers at odds: the case of the IFRS Foundation Trustees’ consultation paper on sustainability reporting",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-2018 · Global Energy Corporations and Climate Change: The Role of Formal and Informal Institutions in Shaping Climate Change Risk Disclosure",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-2046 · Corporate Climate Transition Accountability in International Law: Legalisation, Climate Justice and the Asian Global Value-Chain Perspective",
+      "reason": "Doctrinal/comparative/normative international-law analysis of disclosure,due diligence,plans andremedy; climate-justice/supplier-cost pathway proposed, not empirically tested.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-2057 · Disentangling the Effects of Firm‐Level Climate Risk and Capital Market Signalling: Evidence From Stock Price Informativeness",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-2093 · Carbon Disclosure: A Systematic Literature Review and Bibliometric Analysis using Biblioshiny",
+      "reason": "Biblioshiny/PRISMA bibliometric mapping ofroughly400articles; network analysis does not establish the abstract’s claim that disclosure is substantive rather than a façade.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-2094 · Climate Change Disclosure and Sustainability Awards: Does Assurance Add Value? Evidence From the European Context",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-2130 · A global study of climate uncertainty and carbon assurance",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-2145 · The imperative of sustainability reporting: framework evolution towards double materiality and life cycle assessment",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-2219 · Mapping accounting literature on climate finance: identifying research gaps and reflections on future research",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-2358 · An Empirical Approach to Integrating Climate Reputational Risk in Long-Term Scenario Analysis",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-2434 · esg2go: A Method to Reduce Bias, Improve Coherence, and Increase Practicality of ESG Rating and Reporting",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-2652 · Corporate Fiduciary Duties and the Climate and Biodiversity Crisis",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-2670 · Inscription networks: finance, infrastructural power, and the governance of climate risk",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-2782 · Sustainability for whom? Power, risk, and ESG investing in rental housing",
+      "reason": "Narrative synthesis of ESG and rental-housing governance/distribution.56reviewed sources are not56new independently appraised findings. Retain housing/distribution mechanisms as citation leads,not a measured UK mandate effect.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-2799 · Climate change disclosure and evolving institutional investor salience: Roles of the Principles for Responsible Investment",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-3011 · Greenhouse Gas Emissions and Cost of Debt: Evidence From European Firms Under Mandatory and Voluntary Disclosure",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-3065 · Carbon Disclosure and Climate Change Mitigation in the European Union: Diffusion and Dominance of Transparency Frames",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-3145 · The impact of audit quality and climate change reporting on corporate performance: a review and future research agenda",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-3226 · Carbon accounting for the translation of net-zero targets into business operations",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-3275 · OECD Review on Aligning Finance with Climate Goals 2026: Different Policy Playbooks, Untapped Investment Opportunities",
+      "reason": "Whole OECD2026 report contains chapters already represented by financial-pensions/root context families. Container is not another replication. Unappraised chapters/primary references remain discovery leads.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-3633 · Essays on accounting, finance and management considerations of managing net-zero target setting",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-3823 · Carbon disclosure and investor decision-making: A systematic review of mechanisms, contexts, and methodological quality",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-3893 · Mapping the Field of Carbon Emissions Disclosure: Expanding the Research Scope",
+      "reason": "Bibliometric/content review:466WoSdocuments,74high-impact papers selectively content-coded. Citation centrality does not appraise policy effects. Primary PDF DOI ends vol18no1.5 whereas discovery metadata ends .4; preserve discrepancy and use PDF identity,not silent DOI equivalence.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-3910 · Unpacking climate disclosure: A multi-level integrated framework for understanding the corporate sustainability disclosure landscape",
+      "reason": "Integrative conceptual review140peer-reviewed papers,Scopus/WoSsearchMay2024;510entries,48duplicates removed.12thematic links are a conceptual model,not independent causal corroboration. Source itself calls it a guide rather than definitive evidence closure.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-4167 · Field-configuring events and the failure to standardise accounting for carbon emissions",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-4169 · Risks Itemized, Opportunities Asserted: A Pilot Study of the Climate Risk-Opportunity Disclosure Gap in Early ISSB-Aligned and ESRS Reports",
+      "reason": "No adequate abstract in discovery metadata; eligibility/primary appraisal pending. Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-4361 · A Strategic Governance Perspective on Carbon Accounting Enablers: An In‐Depth Qualitative Examination of Business Strategies",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-4400 · The political economy of mandatory disclosure: a literature review",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-4411 · International Environmental Obligations and Corporate Accountability for Climate Change: A Doctrinal and Comparative Analysis of Emerging Accountability Pathways",
+      "reason": "Doctrinal/comparative accountability analysis distinguishing soft law,regulatory enforcement and private damages. Source-proposed pathways need original legal-source verification; no empirical compliance-effect estimate imported.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-4467 · The Transparency‐Capability Dilemma: Configuring Stakeholder‐Engagement to Overcome Scope‐3 Inertia in Net‐Zero Supply Chains",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-4479 · The Impact of Generative AI on the Perpetuation and Detection of Greenwashing in Sustainability Reports: Insights From an Experiment",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-4765 · The Impact of Sustainability Audit Quality on Corporate Climate Change Performance: The Role of Governance Quality and Greenwashing",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-4790 · Determinants of Corporate Carbon Emission Disclosure: A PRISMA-Based Systematic Literature Review",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-4824 · Devaluing Sustainability: Financialized Disclosure Governance and Transparency in Modern Slavery and Climate Change",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-5081 · Do Sustainability Assurance Practices Address the Greenwashing Concerns of Regulators",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-5082 · Environmental greenwashing in Japan: the roles of corporate governance and assurance",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-5490 · Green Pills: Making Corporate Climate Commitments Credible",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-5720 · Corporate Climate Governance",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-5738 · Beyond Single-Theory Explanations: A Dual-Capacity Model of Carbon Disclosure Effectiveness in Sustainable Finance",
+      "reason": "Review44Scopus/English studies,searchJuly2025 coveringJan2015–June2025. Reported medians of heterogeneous coefficients and mechanism percentages are not harmonized meta-analytic causal effects. Originals remain citation-screening leads.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-5742 · Sustainability Management in Private Capital Markets: Important and Distinct, yet Underexplored-Institutional Pressures, Legitimacy, and ESG Disclosure",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-5777 · The Divergence of Mandatory Climate Disclosure in the U.S. and the EU",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-5778 · Accounting for Carbon Emissions Through Green Supply Chain Management: A Systematic Literature Review",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-5846 · Accounting and accountability for and by the fossil fuel industry in a carbon-constrained world",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-5874 · What have we Learned about Green and Climate Finance?",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-5918 · Companies’ roads to a net-zero greenhouse gas footprint and related disclosure quality in their corporate reports",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-5971 · ESG Fraud Risks: A Research Agenda",
+      "reason": "Reviewer read the complete available title/abstract in retained routed-metadata-digest. Relevant disclosure quality, legal design, institutions, user-response, cost/outcome or review-citation context retained; no extracted effect inferred from metadata. Recorded public routes failed or returned non-PDF; absence of accessible full text is not an exclusion.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "CR-OA-0449 · Sustainability reporting and the role of stock exchanges: Evidence from the TCFD recommendations",
+      "reason": "Exact title/DOI reconciled with version-specific extracted findings. Consult primary appraisal, confidence and limits.",
+      "next_action": "Read relevant methods/results and source versions, then citation-chase material primary/review seeds."
+    },
+    {
+      "task": "Earlier review backward-citation screening",
+      "reason": "Hahn2015public reference list captured101occurrences,including66starred original review articles; references are discovery leads,not accepted findings.",
+      "next_action": "Reconcile against existing families and screen retained earlier primary mechanisms; obtain primary texts before extracting findings."
+    },
+    {
+      "task": "LC-aa7f86f168f8 · Sweden: Financial Sector Assessment Program–Technical Note on Supervision and Disclosure of Climate-Related Risks",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-1f7d0ab86860 · The Effect of Environmental Preferences on Investor Responses to ESG Disclosure",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-71596e7fa5e7 · Greening the UK financial system – a fit for purpose approach",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-442ac8a2a529 · Climate Change and Financial Instability: Risk Disclosure and the Problematics of Neoliberal Governance",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-d35f997b19b6 · Carbon Accounting by Public and Private Financial Institutions: Can We Be Sure Climate Finance Is Leading to Emissions Reductions?",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-9827c72537f4 · Taking climate-related disclosure to the next level: Minimum requirements for financial institutions",
+      "reason": "HTTP response retained but does not establish full-text availability or appraisal; inspect page/abstract and find repository copy.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-2fa9524e2ae4 · The Alignment Cookbook - A Technical Review of Methodologies Assessing a Portfolio’s Alignment with Low-carbon Trajectories or Temperature Goal",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-1a1a41717dcd · Measuring the sustainability of investment funds: A critical review of methods and frameworks in sustainable finance",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-ac896696d0d4 · Measuring Firm Environmental Performance to Inform Asset Management and Standardized Disclosure",
+      "reason": "HTTP response retained but does not establish full-text availability or appraisal; inspect page/abstract and find repository copy.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-e48eabdf9818 · The determinants of voluntary climate change disclosure commitment and quality in the banking industry",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-fc174d3bc30f · The Climate Crisis and Private Companies: How to Address the Sustainability Arbitrage Problem?",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-c1684771a09a · Adverse Selection as a Policy Instrument: Unraveling Climate Change",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-304f1ac2e2ab · The Effect of ESG Disclosure on Corporate Investment Efficiency",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-4a11ba1a3909 · Does the CDS Market Reflect Regulatory Climate Risk Disclosures?",
+      "reason": "HTTP response retained but does not establish full-text availability or appraisal; inspect page/abstract and find repository copy.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-0c74b5514cba · Are Green Funds for Real?",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-2c3807358ddb · Beyond Pigou: Disclosure and the Green Transition of Markets",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-8ca96e43947f · Climate Risk Disclosure and Risk Sharing in Financial Markets",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-7886fdad0278 · Do mutual funds greenwash? Evidence from Fund Name Changes",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-3d949d751e90 · Mandatory Investor Disclosure, Sustainability Commitments,&amp;nbsp;and Portfolio Decarbonization",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-4958545df46d · Shareholder activism and firms' voluntary disclosure of climate change risks",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-5288581018f5 · Deterrence effects of disclosure: The impact of environmental information disclosure on emission reduction of firms",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-d79e56c36321 · Does environmental information disclosure improve energy efficiency?",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-4575e262e5e2 · DO BUSINESSES THAT DISCLOSE CLIMATE CHANGE INFORMATION EMIT LESS CARBON? EVIDENCE FROM S&amp;P 500 FIRMS",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-07de9fd3d787 · The impact of carbon disclosure and carbon emissions intensity on firms' idiosyncratic volatility",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-09e101dce604 · Greening through centralization of environmental monitoring?",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-40bf0661e302 · Financial report comment letters and greenwashing in environmental, social and governance disclosures: Evidence from China",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-06ffaf4c4c53 · Are SRI funds financing carbon emissions? An input-output life cycle assessment of investment funds",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-bbe74c9a22c3 · Green securities policy and the environmental performance of firms: Assessing the impact of China's pre-IPO environmental inspection policy",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-82846c242a10 · Effect of carbon information disclosure with consistent evaluation standards: An empirical study about carbon efficiency label in Huzhou China",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-689697dd7b7a · Sustainability or Greenwashing: Evidence from the Asset Market for Industrial Pollution",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-f6fc088e1e9f · Green supply chain management for carbon accountability",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-24770fc585ee · Third-party environmental information disclosure and firms' carbon emissions",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-15985f75030c · Regulation of environmental, social and governance disclosure greenwashing behaviors considering the risk preference of enterprises",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-bd4b96562ba9 · When attention to climate change matters: The impact of climate risk disclosure on firm market value",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-474d002d48b0 · Sustainable finance versus environmental policy: Does greenwashing justify a taxonomy for sustainable investments?",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-951fb86939c2 · Environmental management system certification and corporate ESG greenwashing",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-4dac94c2f1fc · How does environmental disclosure impede regional carbon emissions? Insights from extensive and intensive margins",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-3c07acea4337 · Environmental information transparency and firms' sustainable development: Evidence from automatic environment monitoring and information disclosure in China",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-cd87199bcc0c · Promoting continuous emissions monitoring systems to curb rent-seeking: Evolutionary game insights",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-3bec1551394a · Research on the optimal incentive and constraint mechanisms for corporate carbon information disclosure considering different market contexts: A network-based evolutionary game analysis",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-7352e18494f1 · Walking the Talk? Bank Climate Commitments and Green Lending in Emerging Markets",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-b2b967cb310b · Sustainable Banking",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-f450f3897242 · Sustainable investments: One for the money, two for the show",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-afa706b7ea2c · Do energy audits help SMEs to realize energy-efficiency opportunities?",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-87ec30483bb5 · Effectiveness of energy audits in small business organizations",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-8e0a6c39d488 · Energy efficiency and the direct and indirect effects of energy audits and implementation support programmes in Germany",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-fbec83415b64 · Promoting energy efficiency in Japanese manufacturing industry through energy audits: Role of information provision, disclosure, target setting, inspection, reward, and organizational structure",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-3c53dd56f3c3 · Green financial system regulation shock and greenwashing behaviors: Evidence from Chinese firms",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-ba79bb62b01c · Regulatory effect of improving environmental information disclosure under environmental tax in China: From the perspectives of temporal and industrial heterogeneity",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-f6bf5a3ba400 · Design of sustainable performance targets: Mitigating greenwashing in sustainability-linked loans",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-61f6c51248f4 · Transparency and the Visibility of Misconduct: Evidence from ESG Disclosure Mandates",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-6b6e842dca30 · Beyond voluntary disclosure: why a ‘market-shaping’ approach to financial regulation is needed to meet the challenge of climate change",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-bedc20a1a353 · Climate-Related Financial Policy in a World of Radical Uncertainty: Towards a Precautionary Approach",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-e25c7663d05b · On the social value of publicly disclosed information and environmental regulation",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-5506a484746d · Analysis of corporate CO2 and energy cost efficiency: The role of performance indicators and effective environmental reporting",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-a72ae3ba8094 · Fuel mix disclosure in Germany—The effect of more transparent information on consumer preferences for renewable energy",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-e51217dfeea8 · “Show Me the Energy Costs”: Short and Long-term Energy Cost Disclosure Effects on Willingness-to-pay for Residential Energy Efficiency",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-e670324caadd · The importance of green patents for CDS pricing: The role of environmental disclosures",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-0f11fab92b61 · Real-time emissions data disclosure of Waste-to-Energy incineration plants and public risk perceptions: Evidence from the housing market",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "LC-b2b5ee141d1b · Banking Law and Climate Change: Key Legal Issues",
+      "reason": "Relevant candidate; public source route or explicit publisher redirect failed. Eligibility is not rejected for access.",
+      "next_action": "Follow the recorded primary URL and alternative repository route; preserve awaiting status until text/identity is resolved."
+    },
+    {
+      "task": "Appraise eligible citation mechanisms and resolve uncertain identities",
+      "reason": "Initial title/available-abstract screening is complete. Eligible/conditional leads,context sources and uncertain cases remain separately visible;not every global CSRassociation is a matched policy mechanism.",
+      "next_action": "Use main-citation-screening/reconciled-occurrence-decisions.json;prioritize direct UK evidence and concrete missing construct/population/outcome links. Read known available primaries,compare versions and retain actual access failures."
+    },
+    {
+      "task": "Necessary UK full-text/version retrieval",
+      "reason": "Three newly appraised UK narrative/CSR records remain primary-abstract only; Khatri analyst conference registrations have no attached artifacts. Bolton/Kacperczyk selected primary sections are not a continuous final-paper read.",
+      "next_action": "Obtain JAOC-09-2024-0295, SAMPJ-04-2024-0348 and ARJ-04-2024-0136 full bodies; recover the2023Khatri analyst paper; compare SSRN3755613 with EAR2026UK methods and uncertainty. Publisher403 and empty NVA artifacts are source-specific limits."
+    }
+  ],
+  "initial_citation_screening_receipt": "review/main-citation-screening/integration-receipt.json",
+  "production_lane_retrieval_states": {
+    "access_failed": 241,
+    "retrieved_page_identity_or_access_pending": 83,
+    "available_pdf_appraisal_pending": 32,
+    "not_requested_provider_rate_limited": 1
+  },
+  "available_primary_appraisal_queue": [
+    "review/main-citation-screening/primary/MCS-085f6303c988-91d4f24.pdf",
+    "review/main-citation-screening/primary/MCS-14019535eadc-bf66c02.pdf",
+    "review/main-citation-screening/primary/MCS-1a38d6ff34fd-ba8eb20.pdf",
+    "review/main-citation-screening/primary/MCS-1d0ba91b21a1-41493ed.pdf",
+    "review/main-citation-screening/primary/MCS-2a8163536d01-b7b2c45.pdf",
+    "review/main-citation-screening/primary/MCS-2d72f234e46a-4ecb365.pdf",
+    "review/main-citation-screening/primary/MCS-3420ca795f98-dac4e35.pdf",
+    "review/main-citation-screening/primary/MCS-4fb2e22759f5-5bbd8bf.pdf",
+    "review/main-citation-screening/primary/MCS-50b043c7b9f9-2a21e89.pdf",
+    "review/main-citation-screening/primary/MCS-512d0557b653-f9631ab.pdf",
+    "review/main-citation-screening/primary/MCS-5f4cae8e4e31-0305788.pdf",
+    "review/main-citation-screening/primary/MCS-688f6c20bc89-384dda3.pdf",
+    "review/main-citation-screening/primary/MCS-6d3e23624896-3d04808.pdf",
+    "review/main-citation-screening/primary/MCS-87cb6d350692-4484d8a.pdf",
+    "review/main-citation-screening/primary/MCS-8a502b8ded7d-e9d857a.pdf",
+    "review/main-citation-screening/primary/MCS-9a66e1c06342-eab9499.pdf",
+    "review/main-citation-screening/primary/MCS-9b02dc08a179-897dc1a.pdf",
+    "review/main-citation-screening/primary/MCS-b2b00b310503-feeb124.pdf",
+    "review/main-citation-screening/primary/MCS-cd2c4af432cc-4d725e8.pdf",
+    "review/main-citation-screening/primary/MCS-cf4b32f6e990-486ee5a.pdf",
+    "review/main-citation-screening/primary/MCS-d5d06e39b8f6-d3e47bf.pdf",
+    "review/main-citation-screening/primary/MCS-d84b9afeae0c-691edb8.pdf",
+    "review/main-citation-screening/primary/MCS-dc78dcf34261-2153457.pdf",
+    "review/main-citation-screening/primary/MCS-e251d103cfb5-8b75b50.pdf",
+    "review/main-citation-screening/primary/MCS-e779138cc64b-c620163.pdf",
+    "review/main-citation-screening/primary/MCS-f14bc41e11b3-cfe4863.pdf",
+    "review/main-citation-screening/primary/MCS-f93b603473b4-9765c81.pdf",
+    "review/main-citation-screening/primary/MCS-fc77c369122d-234a441.pdf",
+    "review/main-citation-screening/primary/MCS-fedeace9fe81-e02effb.pdf"
+  ],
+  "production_scope_materiality": "review/main-citation-screening/production-scope-materiality.json",
+  "material_addenda_receipt": "review/material-addenda-snapshot-receipt.json",
+  "scope_supplements": [
+    "review/main-citation-screening/corporate-scope-priority-supplement.json",
+    "review/main-citation-screening/financial_pensions_literature-scope-priority.json",
+    "review/main-citation-screening/energy_green_claims_literature-PRIORITY.json",
+    "review/main-citation-screening/production-scope-materiality.json"
+  ]
+}

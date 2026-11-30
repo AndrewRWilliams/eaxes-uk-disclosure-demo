@@ -1,0 +1,2521 @@
+{
+  "scope": "Presentation-only public links; no scientific reappraisal or score replacement",
+  "changes": [
+    {
+      "kind": "reference",
+      "id": "CR-REF-SECR2026",
+      "old": "review/handoffs/corporate-reporting/sources/secr-evaluation-2026.pdf",
+      "new": "https://assets.publishing.service.gov.uk/media/6977465fd345446f8ce71ef2/secr-evaluation-report.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-PIR-SECR2026",
+      "old": "review/handoffs/corporate-reporting/sources/secr-pir-oct2026.pdf",
+      "new": "https://assets.publishing.service.gov.uk/media/6977465fd345446f8ce71ef2/secr-evaluation-report.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-DOWNAR2019",
+      "old": "review/handoffs/corporate-reporting/sources/downar-dp1795.pdf",
+      "new": "https://link.springer.com/article/10.1007/s11142-021-09611-x",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-GREWAL-CURRENT",
+      "old": "review/handoffs/corporate-reporting/sources/grewal-current-manuscript.pdf",
+      "new": "https://jody-grewal.weebly.com/uploads/1/4/6/4/146486938/manuscript.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-GREENWASH2023",
+      "old": "review/handoffs/corporate-reporting/sources/grewal-greenwashing-2023.pdf",
+      "new": "https://www.mcgill.ca/desautels/files/desautels/marc-2023-session-5.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-SCOPE3-2024",
+      "old": "review/handoffs/corporate-reporting/sources/scope3-call-analysis-2024.pdf",
+      "new": "https://assets.publishing.service.gov.uk/media/67499f7e75bb645366b3a1e7/summary-of-responses-call-for-evidence-scope-3-emissions-reporting.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-FRC-TCFD2022",
+      "old": "review/handoffs/corporate-reporting/sources/frc-tcfd-2022.pdf",
+      "new": "https://media.frc.org.uk/documents/TCFD_disclosures_and_climate_in_the_financial_statements.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-JOUVENOT2022",
+      "old": "review/handoffs/corporate-reporting/sources/jouvenot-thesis.pdf",
+      "new": "https://access.archive-ouverte.unige.ch/access/metadata/bcfa3e29-0b46-45c1-9b74-7d452c6f4f74/download",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-BETTIGNIES2020",
+      "old": "review/handoffs/corporate-reporting/sources/bettignies-rev1.pdf",
+      "new": "https://www.nber.org/system/files/working_papers/w28159/revisions/w28159.rev1.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-BOAMAH2022",
+      "old": "review/handoffs/corporate-reporting/sources/boamah-2022.pdf",
+      "new": "https://www.sciencedirect.com/science/article/pii/S0165176522002762",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-BABOUKARDOS2017",
+      "old": "review/handoffs/corporate-reporting/sources/baboukardos-2017.pdf",
+      "new": "https://repository.essex.ac.uk/19426/1/Baboukardos%20-%20AF%202017.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-MATTHEWS2024",
+      "old": "review/handoffs/corporate-reporting/sources/matthews-whiterose.pdf",
+      "new": "https://eprints.whiterose.ac.uk/id/eprint/215815/7/Carbon%20disclosure%20%20greenhouse%20gas%20emissions%20and%20market%20value%20of%20FTSE%20350%20firms%20%20%20evidence%20from%20voluntary%20carbon%20disclosers%20versus%20non-disclosers.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-TAURINGANA2015",
+      "old": "review/handoffs/corporate-reporting/sources/tauringana-2015.pdf",
+      "new": "https://eprints.bournemouth.ac.uk/22979/1/The%20effect%20of%20DEFRA%20Open%20Access%202014.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-ATTENBOROUGH2022",
+      "old": "review/handoffs/corporate-reporting/sources/attenborough-2022.pdf",
+      "new": "https://link.springer.com/article/10.1007/s40804-022-00246-2",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-UPRETI2025",
+      "old": "review/handoffs/corporate-reporting/sources/upreti-2025.pdf",
+      "new": "https://cronfa.swansea.ac.uk/Record/cronfa70757/Download/70757__35680__1699b15b9f0c4381a387823870bcd0fb.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-RAUNGSOMBUT2026",
+      "old": "review/handoffs/corporate-reporting/sources/raungsombut-thesis.pdf",
+      "new": "https://stax.strath.ac.uk/downloads/41687j216?locale=en",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-AYOOLA2026",
+      "old": "review/handoffs/corporate-reporting/sources/ayoola-scope2-2026.docx",
+      "new": "https://doi.org/10.5281/zenodo.19084668",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-LIU2023",
+      "old": "review/handoffs/corporate-reporting/sources/liu-2023.pdf",
+      "new": "https://centaur.reading.ac.uk/112816/9/1-s2.0-S1057521923003629-main.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-GERGED2021",
+      "old": "review/handoffs/corporate-reporting/sources/gerged-equity-2021.pdf",
+      "new": "https://eprints.whiterose.ac.uk/id/eprint/205434/1/Gerged%2C%20Matthews%20%26%20Elheddad%20%282020%29.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-OROURKE2024",
+      "old": "review/handoffs/corporate-reporting/sources/orourke-scenarios2024-pure.pdf",
+      "new": "https://pure.manchester.ac.uk/ws/portalfiles/portal/328569914/FULL_TEXT.PDF",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-FRC-SCENARIO2021",
+      "old": "review/handoffs/corporate-reporting/sources/frc-scenario2021.pdf",
+      "new": "https://pure.manchester.ac.uk/ws/portalfiles/portal/328569914/FULL_TEXT.PDF",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-ORSINI2022",
+      "old": "review/handoffs/corporate-reporting/sources/orsini2022-nva.pdf",
+      "new": "https://api.nva.unit.no/publication/0199145c5eef-1bca4ce9-2c37-46a8-99e8-2a199db6cb82",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-WITNEY2026",
+      "old": "review/handoffs/corporate-reporting/sources/fmg-review-jan2026.pdf",
+      "new": "https://www.fmg.ac.uk/sites/default/files/2026-01/FSF-SP1-updated.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-YASAR2023",
+      "old": "review/handoffs/corporate-reporting/sources/yasar-2023.pdf",
+      "new": "https://www.tandfonline.com/doi/full/10.1080/23311975.2023.2275849",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-PHILLPOTTS2025",
+      "old": "review/handoffs/corporate-reporting/sources/phillpotts-2025.pdf",
+      "new": "https://link.springer.com/article/10.1111/jiec.70106",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-FRC-CLIMATE2020",
+      "old": "review/handoffs/corporate-reporting/sources/frc-climate-2020.pdf",
+      "new": "https://media.frc.org.uk/documents/FRC_Climate_Thematic__Corporate_Reporting.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-ALSAIFI-CARBON2021",
+      "old": "review/handoffs/corporate-reporting/sources/alsaifi-carbon-2021.pdf",
+      "new": "https://doi.org/10.5267/j.msl.2020.8.023",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-ALSAIFI-FIN2020",
+      "old": "review/handoffs/corporate-reporting/sources/alsaifi-financial-2020.pdf",
+      "new": "https://onlinelibrary.wiley.com/doi/full/10.1002/bse.2426",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-ALSAIFI-MARKET2020",
+      "old": "review/handoffs/corporate-reporting/sources/alsaifi-market-2020.pdf",
+      "new": "https://www.sciencedirect.com/science/article/pii/S0959652620314244",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-BROWN2022",
+      "old": "review/handoffs/corporate-reporting/sources/brown-2022.pdf",
+      "new": "https://doi.org/10.1177/14614529221111854",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-BOWLER2024",
+      "old": "review/handoffs/corporate-reporting/sources/bowler-brewery-2024.pdf",
+      "new": "https://doi.org/10.1016/j.jclepro.2023.140181",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-ALSAIFI-RISK-THESIS2019",
+      "old": "review/handoffs/corporate-reporting/sources/alsaifi-thesis-2019.pdf",
+      "new": "https://outputs.ncl.ac.uk/articles/thesis/Essays_on_carbon_disclosure_and_financial_consequences/34681275",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-AECOM2021",
+      "old": "review/handoffs/corporate-reporting/sources/aecom-private-2021.pdf",
+      "new": "https://publications.aecom.com/media/files/An_assessment_of_climate-related_reporting_by_large_UK_private_companies_AECOM.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-ACCA-IFRS2022",
+      "old": "review/handoffs/corporate-reporting/sources/acca-ifrs-readiness-2022.pdf",
+      "new": "https://www.accaglobal.com/policy-and-insights/reports/2022/companies-readiness-adopt-ifrs-s2.html",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-ARNOLD2023",
+      "old": "review/handoffs/corporate-reporting/sources/transferred-emissions-2023.pdf",
+      "new": "https://ccsi.columbia.edu/sites/default/files/content/docs/Fossil-Fuel-Asset-Sales-Enhanced-Transparency-Carbon-Accounting.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-ASHIZAWA2026",
+      "old": "review/handoffs/corporate-reporting/sources/csrd-issb-thesis-2026-retry.pdf",
+      "new": "https://dash.harvard.edu/handle/1/42735596",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-CRC-ECON2015",
+      "old": "review/handoffs/corporate-reporting/sources/crc-econometric-2015.pdf",
+      "new": "https://assets.publishing.service.gov.uk/media/5a818cb6e5274a2e8ab54965/CRC_evaluation_econometric_report_FINAL_150709.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-CRC-SYNTHESIS2015",
+      "old": "review/handoffs/corporate-reporting/sources/crc-synthesis-2015.pdf",
+      "new": "https://assets.publishing.service.gov.uk/media/5a818cb6e5274a2e8ab54965/CRC_evaluation_econometric_report_FINAL_150709.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-STAPLEDON2026",
+      "old": "review/handoffs/corporate-reporting/sources/transition-readiness-2026.pdf",
+      "new": "https://www.nature.com/articles/s44168-026-00392-0",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-TPI-FCA2026",
+      "old": "review/handoffs/corporate-reporting/sources/tpi-fca-2026.pdf",
+      "new": "https://researchonline.lse.ac.uk/id/eprint/137851/",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-VENTURINI2025",
+      "old": "review/handoffs/corporate-reporting/sources/venturini-2025.pdf",
+      "new": "https://centaur.reading.ac.uk/130917/",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-MUSA2026",
+      "old": "review/handoffs/corporate-reporting/sources/climate-accounting-slr-2026.pdf",
+      "new": "https://www.nature.com/articles/s41599-026-08242-4",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-PAREEK2026",
+      "old": "review/handoffs/corporate-reporting/sources/varieties-esg-2026.pdf",
+      "new": "https://restitutionlawreview.co.uk/index.php/rlr/article/view/280",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-ACCA-EXTRACTIVES-BASE2021",
+      "old": "review/handoffs/corporate-reporting/sources/acca-extractive-baseline-2021.pdf",
+      "new": "https://www.accaglobal.com/content/dam/gb/policy-and-insights/reports/2021/climate-change-disclosures.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-ACCA-EXTRACTIVES-AUG2021",
+      "old": "review/handoffs/corporate-reporting/sources/acca-extractive-followup-2021.pdf",
+      "new": "https://www.accaglobal.com/content/dam/gb/policy-and-insights/reports/2021/climate-change-disclosures.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-ACCA-EXTRACTIVES-NOV2021",
+      "old": "review/handoffs/corporate-reporting/sources/acca-extractive-comparative-2021.pdf",
+      "new": "https://www.accaglobal.com/content/dam/gb/policy-and-insights/reports/2021/climate-change-disclosures.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-TANG-ADAPTATION2022",
+      "old": "review/handoffs/corporate-reporting/sources/adaptation-nondisclosure-2022.pdf",
+      "new": "https://doi.org/10.21203/rs.3.rs-1362845/v1",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-BANKAR2025",
+      "old": "review/handoffs/corporate-reporting/sources/klumpes-transition-2025.pdf",
+      "new": "https://www.cambridge.org/core/journals/british-actuarial-journal/article/international-practices-in-climate-transition-plan-reporting-lost-in-translation/6426F4B22D59557C38D0369BB78CAF29",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-FCA-PS26-19",
+      "old": "review/handoffs/corporate-reporting/sources/fca-ps26-19.pdf",
+      "new": "https://www.fca.org.uk/publication/policy/ps26-19.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-BOLTON-MANDATE2021",
+      "old": "review/handoffs/corporate-reporting/sources/bolton-carbon-mandate2021.pdf",
+      "new": "https://madoc.bib.uni-mannheim.de/60859/1/MBR_Article.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-RAJE2026",
+      "old": "review/handoffs/corporate-reporting/sources/raje-disclosure-law-2026.pdf",
+      "new": "https://lawreview.lse.ac.uk/articles/1053/files/69d81450cd834.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-TROSHANI2024",
+      "old": "review/handoffs/corporate-reporting/sources/troshani-infrastructure2024.pdf",
+      "new": "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/214416003/TroshaniI2023Corporate_AAM.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-GUENTHER2016",
+      "old": "review/handoffs/corporate-reporting/sources/stakeholder-reporting-2019.pdf",
+      "new": "https://tud.qucosa.de/api/qucosa%3A35436/attachment/ATT-0/",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-PHILLPOTTS-SCOPE3-2026",
+      "old": "review/handoffs/corporate-reporting/sources/phillpotts-thesis-2026.pdf",
+      "new": "https://link.springer.com/article/10.1007/s44498-026-00003-5",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-CAI2022",
+      "old": "review/handoffs/corporate-reporting/sources/cai-shell2022.pdf",
+      "new": "https://bcpublication.org/index.php/BM/article/download/2313/2293",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-SULLIVAN-GOULDSON2012-WP",
+      "old": "review/handoffs/corporate-reporting/sources/sullivan-limits-wp104.pdf",
+      "new": "https://www.cccep.ac.uk/wp-content/uploads/2015/10/WP104-limits-of-carbon-reporting.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-SULLIVAN2012-read",
+      "old": "review/routed-primary/SULLIVAN-BRISTOL.html",
+      "new": "https://www.cccep.ac.uk/wp-content/uploads/2015/10/WP104-limits-of-carbon-reporting.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-REF-SHIRAI2023",
+      "old": "review/handoffs/corporate-reporting/sources/shirai-transition2023.pdf",
+      "new": "https://www.adb.org/publications/enhancing-the-credibility-of-corporate-climate-pledges-bringing-climate-transition-plans-and-climate-scenario-analysis-into-the-mainstream",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-ECB2872-read",
+      "old": "review/corpus-primary/LC-710319f9e7d6-1.pdf",
+      "new": "https://link.springer.com/article/10.1007/s10693-024-00435-9",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-ECB2882-read",
+      "old": "review/corpus-primary/LC-71d8997f68ef-1.pdf",
+      "new": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2024.07420",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-890a3cd874ce-read",
+      "old": "review/corpus-primary/LC-890a3cd874ce-1.pdf",
+      "new": "https://www.federalreserve.gov/econres/ifdp/files/ifdp1368.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R01",
+      "old": "review/handoffs/energy-green-claims/sources/esos-phase-3-interim-2026.pdf",
+      "new": "https://www.gov.uk/government/publications/energy-savings-opportunity-scheme-phase-3-interim-evaluation",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R02",
+      "old": "review/handoffs/energy-green-claims/sources/esos-phase-2-2020.pdf",
+      "new": "https://assets.publishing.service.gov.uk/media/5ec7e41fd3bf7f4601e5764e/energy-audits-reporting-research-esos-phase-2-main-report.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R03",
+      "old": "review/handoffs/energy-green-claims/sources/esos-phase-2-technical-2020.pdf",
+      "new": "https://assets.publishing.service.gov.uk/media/5e53d6c6e90e074dc79bd599/research-on-energy-audits-and-reporting-including-ESOS-phase-2-technical-report.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R04",
+      "old": "review/handoffs/energy-green-claims/sources/esos-phase-1-2017.pdf",
+      "new": "https://assets.publishing.service.gov.uk/media/5a81e9bc40f0b62302699d6c/Evaluation_of_ESOS_Interim_process_and_early_impact_evaluation_report_FINAL.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R13",
+      "old": "review/handoffs/energy-green-claims/sources/esos-evidence-review-phase1-2020.pdf",
+      "new": "https://assets.publishing.service.gov.uk/media/5e53ca31e90e074dca7479f1/research-on-energy-audits-and-reporting-including-ESOS-phase-1-report.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R05",
+      "old": "review/handoffs/energy-green-claims/sources/esos-pir-2025.pdf",
+      "new": "https://assets.publishing.service.gov.uk/media/689c6b3cd2a1b0d5d1bb1260/esos-pir-2025.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R09",
+      "old": "review/handoffs/energy-green-claims/sources/esos-consulting-thesis-2016.pdf",
+      "new": "https://theses.ubn.ru.nl/bitstreams/5bb55902-2428-49f2-9b54-4f5d86ee4ace/download",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R10",
+      "old": "review/handoffs/energy-green-claims/sources/energy-audit-comparability-2017.pdf",
+      "new": "https://www.diva-portal.org/smash/get/diva2:1089743/FULLTEXT01.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R11",
+      "old": "review/handoffs/energy-green-claims/sources/anderson-newell-2004.pdf",
+      "new": "https://fds.duke.edu/db/attachment/320",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R17",
+      "old": "review/handoffs/energy-green-claims/sources/which-green-claims-2025.pdf",
+      "new": "https://media.product.which.co.uk/prod/files/file/gm-e86cc52a-5d79-4873-a72f-8d8f828bcda6-how-green-are-green-claims-which-1.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R35",
+      "old": "review/handoffs/energy-green-claims/sources/gaf-testing-2025.pdf",
+      "new": "https://ecologyandsociety.org/vol30/iss2/art31/ES-2025-16106.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R36",
+      "old": "review/handoffs/energy-green-claims/sources/lifecycle-estimates-2026.pdf",
+      "new": "https://assets-eu.researchsquare.com/files/rs-10232576/v1_covered_5fdf99c1-2962-412d-bc38-f5b773b0b075.pdf?c=1785223345",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R38",
+      "old": "review/handoffs/energy-green-claims/sources/tno-british-efficiency-2019.pdf",
+      "new": "https://publications.tno.nl/publication/34633972/oeahQF/TNO-2019-P10631.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R40",
+      "old": "review/handoffs/energy-green-claims/sources/augmenting-audits-2017.pdf",
+      "new": "https://doi.org/10.1145/3090075",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R56",
+      "old": "review/handoffs/energy-green-claims/sources/cma-literature-review-2021-rehost2023.pdf",
+      "new": "https://assets.publishing.service.gov.uk/media/63d01328d3bf7f3c3fa85a33/MGC_Literature_review_-__1_.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R57",
+      "old": "review/handoffs/energy-green-claims/sources/ec-green-claims-2014.pdf",
+      "new": "https://commission.europa.eu/system/files/2018-05/green-claims-report_en.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R64",
+      "old": "review/handoffs/energy-green-claims/sources/ec-green-claims-2014-appendix3.pdf",
+      "new": "https://commission.europa.eu/system/files/2018-05/green-claims-report-appendix-3_en.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R58",
+      "old": "review/handoffs/energy-green-claims/sources/defra-consumer-green-terms-2011.pdf",
+      "new": "https://www.icaro.uk.com/images/uploads/project_downloads/Consumer_understanding_of_green_terms_-_Main_report.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R59",
+      "old": "review/handoffs/energy-green-claims/sources/john-lewis-label-trial-2014.pdf",
+      "new": "https://assets.publishing.service.gov.uk/media/5a7e40bfe5274a2e87db087b/John_Lewis_trial_report_010914FINAL.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R62",
+      "old": "review/handoffs/energy-green-claims/sources/john-lewis-label-trial-2014-technical.pdf",
+      "new": "https://assets.publishing.service.gov.uk/media/5a74c7d5e5274a3cb286720d/John_Lewis_trial_technical_annex_010914FINAL.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R60",
+      "old": "review/handoffs/energy-green-claims/sources/ev0431-final.pdf",
+      "new": "https://sciencesearch.defra.gov.uk/ProjectDetails?ProjectId=16568",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R88",
+      "old": "review/handoffs/energy-green-claims/sources/ev0431-annex.pdf",
+      "new": "https://sciencesearch.defra.gov.uk/ProjectDetails?ProjectId=16568",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R61",
+      "old": "review/handoffs/energy-green-claims/sources/ev0430-final.pdf",
+      "new": "https://sciencesearch.defra.gov.uk/ProjectDetails?ProjectId=16526",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R89",
+      "old": "review/handoffs/energy-green-claims/sources/ev0430-annex.pdf",
+      "new": "https://sciencesearch.defra.gov.uk/ProjectDetails?ProjectId=16526",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R65",
+      "old": "review/handoffs/energy-green-claims/sources/clientearth-seafood-2011.pdf",
+      "new": "https://www.fishsec.org/app/uploads/2011/03/1294751959_69249.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R66",
+      "old": "review/handoffs/energy-green-claims/sources/bernini-method-review-2023.pdf",
+      "new": "https://www.iris.unict.it/retrieve/1da82456-d506-4ee4-b3d8-ca23b99e887e/Bernini%3B%20Giuliani%20and%20La%20Rosa%2C%202023.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R68",
+      "old": "review/handoffs/energy-green-claims/sources/fella-bausa-2024.pdf",
+      "new": "https://docserv.uni-duesseldorf.de/servlets/DerivateServlet/Derivate-73719/Fella_Bausa_Green.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R70",
+      "old": "review/handoffs/energy-green-claims/sources/timmons-prebunk-2023wp.pdf",
+      "new": "https://www.esri.ie/system/files/publications/WP760.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R71",
+      "old": "review/handoffs/energy-green-claims/sources/marshell-oil-2023.pdf",
+      "new": "https://caselaw.nationalarchives.gov.uk/ukftt/grc/2023/948/data.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R72",
+      "old": "review/handoffs/energy-green-claims/sources/elizabeth-arden-2024.pdf",
+      "new": "https://caselaw.nationalarchives.gov.uk/ukftt/grc/2024/112/data.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R73",
+      "old": "review/handoffs/energy-green-claims/sources/ith-group-2026.pdf",
+      "new": "https://caselaw.nationalarchives.gov.uk/ukftt/grc/2026/740/data.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R74",
+      "old": "review/handoffs/energy-green-claims/sources/lees-cleaning-2026.pdf",
+      "new": "https://caselaw.nationalarchives.gov.uk/ukftt/grc/2026/23/data.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R76",
+      "old": "review/handoffs/energy-green-claims/sources/marlborough-sterling-2023.pdf",
+      "new": "https://caselaw.nationalarchives.gov.uk/ukftt/grc/2023/681/data.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R77",
+      "old": "review/handoffs/energy-green-claims/sources/learndirect-2023.pdf",
+      "new": "https://caselaw.nationalarchives.gov.uk/ukftt/grc/2023/561/data.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R79",
+      "old": "review/handoffs/energy-green-claims/sources/sicherer-thesis-2025.pdf",
+      "new": "https://ecommons.cornell.edu/bitstreams/45afb66e-9396-43a9-81d3-4a84ca210138/download",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R81",
+      "old": "review/handoffs/energy-green-claims/sources/greenhushing-conference-2026.pdf",
+      "new": "https://sustainablefinancealliance.org/wp-content/uploads/2026/08/Greenhushing_39.pdf",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-R82",
+      "old": "review/handoffs/energy-green-claims/sources/li-oil-claims-2022.pdf",
+      "new": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0263596&type=printable",
+      "scope": "exact downloaded source URL"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-REF-KASIM2018",
+      "old": "review/handoffs/root-context/sources/kasim-2018.pdf",
+      "new": "https://ora.ox.ac.uk/objects/uuid:0df04674-7da6-43f2-be08-00ddb8d48f35",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-REF-KAWASHIMA2022",
+      "old": "review/handoffs/root-context/sources/FP-C-a6b641f9ac34.pdf",
+      "new": "https://waseda.repo.nii.ac.jp/records/78527",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-REF-ODWYER2020",
+      "old": "review/handoffs/root-context/sources/CR-OA-0152.pdf",
+      "new": "https://doi.org/10.1108/AAAJ-02-2020-4445",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-REF-GOZLUGOL2023",
+      "old": "review/handoffs/root-context/sources/CR-OA-0135.pdf",
+      "new": "https://doi.org/10.1080/14735970.2023.2191779",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-REF-BEBBINGTON2020",
+      "old": "review/handoffs/root-context/sources/CR-OA-0557.pdf",
+      "new": "https://doi.org/10.1016/j.cpa.2019.04.004",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-REF-AMELI2021",
+      "old": "review/handoffs/root-context/sources/CR-OA-0228.pdf",
+      "new": "https://doi.org/10.1038/s41558-021-01174-8",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-26909bc97ba2-read",
+      "old": "review/corpus-primary/LC-26909bc97ba2-1.pdf",
+      "new": "https://doi.org/10.1038/s41558-021-01174-8",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-REF-ARMOUR2022",
+      "old": "review/handoffs/root-context/sources/CR-OA-0269.pdf",
+      "new": "https://doi.org/10.52214/cblr.v2021i3.9106",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-REF-KNIGHT2010",
+      "old": "review/handoffs/root-context/sources/finance-of-climate-change-thesis.pdf",
+      "new": "https://ora.ox.ac.uk/objects/uuid:7475f9d1-10ec-4585-8ea6-74f878b7c9a3",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-REF-BOECBES2022",
+      "old": "review/handoffs/root-context/sources/boe-cbes-results-2022.html",
+      "new": "https://www.bankofengland.co.uk/stress-testing/2022/results-of-the-2021-climate-biennial-exploratory-scenario",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-REF-OECDMAPPING2026",
+      "old": "review/handoffs/root-context/sources/oecd-mapping-metrics-2026.pdf",
+      "new": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/02/mapping-climate-related-metrics-in-the-financial-sector_92572020/e91736e8-en.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-REF-CAMPBELLSLACK2008",
+      "old": "review/handoffs/root-context/sources/campbell-slack-2008-acca104.pdf",
+      "new": "https://www.accaglobal.com/content/dam/acca/global/PDF-technical/narrative-reporting/rr-104-001.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-REF-CHIU2025",
+      "old": "review/handoffs/root-context/sources/chiu-2025-investment-management.pdf",
+      "new": "https://discovery.ucl.ac.uk/id/eprint/10216376/7/Chiu_kmaf014.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-REF-KRUEGER2015-FEB",
+      "old": "review/handoffs/root-context/sources/krueger-2015-february.pdf",
+      "new": "https://www.ou.edu/content/dam/price/Finance/energyfinanceconference/Climate%20Change%20and%20Firm%20Valuation.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-REF-GOETTSCHE2025",
+      "old": "review/handoffs/root-context/sources/materiality-classifications-2025.pdf",
+      "new": "https://doi.org/10.1007/s11142-025-09908-1",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-ADD-REF-KLAASSEN2021",
+      "old": "review/handoffs/corporate-reporting/addendum/sources/harmonizing-2021-published.pdf",
+      "new": "https://www.nature.com/articles/s41467-021-26349-x",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "CR-ADD-REF-BREIJER2024",
+      "old": "review/handoffs/corporate-reporting/addendum/sources/breijer-2024-published.pdf",
+      "new": "https://doi.org/10.1080/01559982.2024.2326334",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "FP-R128",
+      "old": "review/handoffs/financial-pensions/information-use-addendum/leonelli-columbia.pdf",
+      "new": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Burton%202023/How%20Do%20Consumers%20Use%20Firm%20Disclosure%20-%20Evidence%20from%20a%20Randomized%20Field%20Experiment.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "FP-R133",
+      "old": "review/handoffs/financial-pensions/information-use-addendum/leonelli-registry.html",
+      "new": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Burton%202023/How%20Do%20Consumers%20Use%20Firm%20Disclosure%20-%20Evidence%20from%20a%20Randomized%20Field%20Experiment.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "FP-R131",
+      "old": "review/handoffs/financial-pensions/information-use-addendum/taxonomy-investor-heterogeneity.pdf",
+      "new": "https://link.springer.com/article/10.1007/s11156-024-01297-x",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-ADD-R01",
+      "old": "review/handoffs/energy-green-claims/addendum-citation-lane/sources/beyer-final.pdf",
+      "new": "https://onlinelibrary.wiley.com/doi/10.1111/1475-679X.12505",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "EGC-ADD-R01-APPENDIX",
+      "old": "review/handoffs/energy-green-claims/addendum-citation-lane/sources/beyer-online-appendix.pdf",
+      "new": "https://onlinelibrary.wiley.com/doi/10.1111/1475-679X.12505",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-KSTZ-2021",
+      "old": "review/searches/krueger-2021.pdf",
+      "new": "https://onlinelibrary.wiley.com/doi/full/10.1111/1475-679X.12548",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-PAP-read",
+      "old": "review/corpus-primary/LC-64415b881844-1.pdf",
+      "new": "https://doi.org/10.1016/j.eneco.2025.109084",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-PAP-JRC2023",
+      "old": "review/corpus-primary/LC-64415b881844-2.pdf",
+      "new": "https://doi.org/10.1016/j.eneco.2025.109084",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-BINGLER-read",
+      "old": "review/corpus-primary/LC-90e0fa152729-1.pdf",
+      "new": "https://doi.org/10.1016/j.frl.2022.102776",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-ALLCOTT-read",
+      "old": "review/searches/allcott-june2026.pdf",
+      "new": "https://allcott.people.stanford.edu/research",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "NBER-w34624-January2026",
+      "old": "review/corpus-primary/LC-bce24ff5dcb2-1.pdf",
+      "new": "https://allcott.people.stanford.edu/research",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-SPAANS-read",
+      "old": "review/searches/spaans-2024.pdf",
+      "new": "https://doi.org/10.2139/ssrn.4722820",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-YANG-read",
+      "old": "review/searches/yang-current.pdf",
+      "new": "https://www.nber.org/papers/w28984",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-TOMAR-read",
+      "old": "review/searches/tomar-jan2023.pdf",
+      "new": "https://onlinelibrary.wiley.com/doi/10.1111/1475-679X.12473",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-DEFRA2010-read",
+      "old": "review/searches/defra-2010.pdf",
+      "new": "https://www.gov.uk/government/publications/benefits-of-reporting-greenhouse-gas-emissions",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-IMAI-read",
+      "old": "review/searches/imai-march2025.pdf",
+      "new": "https://www.journals.uchicago.edu/doi/10.1086/741602",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-IMAI-2022",
+      "old": "review/searches/correcting-consumer-co2.pdf",
+      "new": "https://www.journals.uchicago.edu/doi/10.1086/741602",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-TAUFIQUE-read",
+      "old": "review/searches/taufique-published-copy.pdf",
+      "new": "https://www.nature.com/articles/s41558-021-01271-8",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-ba2bc49a27fa-read",
+      "old": "review/corpus-primary/LC-ba2bc49a27fa-1.pdf",
+      "new": "https://www.bancaditalia.it/pubblicazioni/qef/2022-0744/QEF_744_22.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-d47337bd34d6-read",
+      "old": "review/corpus-primary/LC-d47337bd34d6-1.pdf",
+      "new": "https://www.econstor.eu/bitstream/10419/273716/1/1854330292.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-c9fd6c8c0c1a-read",
+      "old": "review/corpus-primary/LC-c9fd6c8c0c1a-1.pdf",
+      "new": "https://static1.squarespace.com/static/531afe04e4b0b17f973f5962/t/5f7b0eb804f4b1678e1a3d45/1601900218570/Assessing+climate+risk+for+investment+portfolios+5Oct2020.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-3cfb88d69c4e-read",
+      "old": "review/corpus-primary/LC-3cfb88d69c4e-1.pdf",
+      "new": "https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2022/05/INSPIRE-Sustainable-Central-Banking-Toolbox-Policy-Briefing-Paper-3.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-92d8bb4ad4e8-read",
+      "old": "review/corpus-primary/LC-92d8bb4ad4e8-1.pdf",
+      "new": "https://www.bde.es/f/webbe/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosTrabajo/23/Files/dt2326e.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-3127e544e713-read",
+      "old": "review/corpus-primary/LC-3127e544e713-1.pdf",
+      "new": "https://www.econstor.eu/bitstream/10419/274021/1/1855144913.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-49ca4c1db8ff-read",
+      "old": "review/corpus-primary/LC-49ca4c1db8ff-1.pdf",
+      "new": "https://doi.org/10.1016/j.ecolecon.2023.107945",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-a0e8dd72e7a7-read",
+      "old": "review/corpus-primary/LC-a0e8dd72e7a7-1.pdf",
+      "new": "https://doi.org/10.1016/j.ecolecon.2023.107792",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-7fb231de3ced-read",
+      "old": "review/corpus-primary/LC-7fb231de3ced-1.pdf",
+      "new": "https://doi.org/10.1016/j.eneco.2024.108039",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-2bf0bc931f96-read",
+      "old": "review/corpus-primary/LC-2bf0bc931f96-1.pdf",
+      "new": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3121~47d80e073f.en.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-570ebc1a57a7-read",
+      "old": "review/corpus-primary/LC-570ebc1a57a7-1.pdf",
+      "new": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3089~b889a488a7.en.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-a406c75f532b-read",
+      "old": "review/corpus-primary/LC-a406c75f532b-1.pdf",
+      "new": "https://doi.org/10.3386/w24664",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-88232430462d-read",
+      "old": "review/corpus-primary/LC-88232430462d-1.pdf",
+      "new": "https://www.fsb.org/wp-content/uploads/P290617-5.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-0133ecd7d1be-read",
+      "old": "review/corpus-primary/LC-0133ecd7d1be-1.pdf",
+      "new": "https://www.fsb.org/wp-content/uploads/P291020-1.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-f164f7ee9524-read",
+      "old": "review/corpus-primary/LC-f164f7ee9524-1.pdf",
+      "new": "https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op303~eaa6fe6583.en.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-894e45c2f461-read",
+      "old": "review/corpus-primary/LC-894e45c2f461-1.pdf",
+      "new": "https://doi.org/10.1016/j.eneco.2024.107779",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-98a5aa82e5ab-read",
+      "old": "review/corpus-primary/LC-98a5aa82e5ab-1.pdf",
+      "new": "https://doi.org/10.1016/j.jeem.2018.03.001",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-CARTER-SCOPE3-read",
+      "old": "review/routed-primary/CR-OA-0421-recovered.pdf",
+      "new": "https://www.ecgi.global/publications/working-papers/real-effects-of-proposed-scope-3-disclosures",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-PHANG-CONTROL-read",
+      "old": "review/routed-primary/CR-OA-0770-recovered.pdf",
+      "new": "https://doi.org/10.1111/1911-3846.13037",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-WALTON-NZ-read",
+      "old": "review/routed-primary/CR-OA-1495.pdf",
+      "new": "https://ojs.victoria.ac.nz/pq/article/view/9632",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-CHAN-LIM-read",
+      "old": "review/routed-primary/CR-OA-0701.pdf",
+      "new": "https://doi.org/10.1007/s40804-024-00326-5",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-ANDREW-CORTESE2011-read",
+      "old": "review/routed-primary/ANDREW-CORTESE2011.pdf",
+      "new": "https://www.uowoajournals.org/aabfj/article/1200/galley/1186/download/",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-BROADSTOCK2017-read",
+      "old": "review/routed-primary/BROADSTOCK2017.pdf",
+      "new": "https://pure.port.ac.uk/ws/portalfiles/portal/8689700/1_s2.0_S0890838917300136_main.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-JIANG2024-read",
+      "old": "review/searches/jiang-sample-methods-web.txt",
+      "new": "https://onlinelibrary.wiley.com/doi/full/10.1111/1475-679X.12583",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-SOLOMON2011-read",
+      "old": "review/routed-primary/SOLOMON2011.html",
+      "new": "https://research.aston.ac.uk/en/publications/private-climate-change-reporting-an-emerging-discourse-of-risk-an/",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-DEVILLIERS-NFRD-read",
+      "old": "review/routed-primary/DEVILLIERS-REPRINT.pdf",
+      "new": "https://doi.org/10.1016/j.bar.2025.101558",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-BILICKA-TAX-read",
+      "old": "review/routed-primary/BILICKA-CESIFO9030.pdf",
+      "new": "https://www.ifo.de/DocDL/cesifo1_wp9030.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-FIECHTER2022-read",
+      "old": "review/searches/fiechter-methods-results-web.txt",
+      "new": "https://onlinelibrary.wiley.com/doi/full/10.1111/1475-679X.12424",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-MATSUMURA-MATERIALITY-read",
+      "old": "review/routed-primary/CR-OA-1016.pdf",
+      "new": "https://doi.org/10.1007/s11142-022-09718-9",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-CANAL-VIEIRA2024-read",
+      "old": "review/routed-primary/CR-OA-0748.pdf",
+      "new": "https://doi.org/10.1177/10860266241229226",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-MONASTEROLO2017-read",
+      "old": "review/routed-primary/CR-OA-0996.pdf",
+      "new": "https://doi.org/10.1007/s10584-017-2095-9",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-LC-82076937322f-read",
+      "old": "review/corpus-primary/LC-82076937322f-1.pdf",
+      "new": "https://doi.org/10.1007/s10584-017-2095-9",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-OECD-EPILLAR2020-read",
+      "old": "review/routed-primary/CR-OA-0788.pdf",
+      "new": "https://www.oecd.org/finance/esg-investing-environmental-pillar-scoring-and-reporting.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-SHIMWELA2026-read",
+      "old": "review/routed-primary/CR-OA-0208.pdf",
+      "new": "https://doi.org/10.1371/journal.pclm.0000951",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-SILVIA2026-read",
+      "old": "review/routed-primary/CR-OA-0430.pdf",
+      "new": "https://doi.org/10.3389/fenvs.2026.1907357",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-NI-CHATREPORT-read",
+      "old": "review/routed-primary/CR-OA-1034.pdf",
+      "new": "https://arxiv.org/abs/2307.15770",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-KARATZOUDI-RISK2025-read",
+      "old": "review/routed-primary/CR-OA-0222.pdf",
+      "new": "https://doi.org/10.3850/978-981-94-3281-3_ESREL-SRA-E2025-P0880-cd",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-YADAV2025-read",
+      "old": "review/routed-primary/CR-OA-1237.pdf",
+      "new": "https://journal.ijarps.org/index.php/IJARPS/article/view/981",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-BUANA2026-read",
+      "old": "review/routed-primary/CR-OA-2135.pdf",
+      "new": "https://doi.org/10.47476/reslaj.v8i10.12865",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-KIM2026-read",
+      "old": "review/routed-primary/KIM2026.pdf",
+      "new": "https://law.yale.edu/sites/default/files/documents/Groups/Workshops/Law%2C%20Economics%20%26amp%3B%20Organization%20Workshop/kim_hajin_whatdosustainabilitydisclosuresdisclose.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-SPACEY-ADAPTATION-read",
+      "old": "review/routed-primary/CR-OA-1312.pdf",
+      "new": "https://doi.org/10.1038/s44168-025-00321-7",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-SPACEY-ADAPTATION-WP",
+      "old": "review/routed-primary/CR-OA-1518.pdf",
+      "new": "https://doi.org/10.1038/s44168-025-00321-7",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-WEAVER-AMBITION-read",
+      "old": "review/routed-primary/CR-OA-2116.pdf",
+      "new": "https://doi.org/10.1038/s41598-025-20203-6",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-MAN-CRYPTO-read",
+      "old": "review/routed-primary/CR-OA-0083.pdf",
+      "new": "https://arxiv.org/abs/2506.16347",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-ZENGHELIS-STERN2016-read",
+      "old": "review/routed-primary/CR-OA-0278.pdf",
+      "new": "https://www.lse.ac.uk/granthaminstitute/publication/the-importance-of-looking-forward-to-manage-risks-submission-to-the-task-force-on-climate-related-financial-disclosures/",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-MURPHY-SEABROOKE-read",
+      "old": "review/routed-primary/CR-OA-0780.pdf",
+      "new": "https://tidsskrift.dk/samfundsokonomen/article/view/140639",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-TPI-STOCKTAKES-read",
+      "old": "review/routed-primary/CR-OA-0203.pdf",
+      "new": "https://researchonline.lse.ac.uk/id/eprint/137907/",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-TPI-STOCKTAKES-2018",
+      "old": "review/routed-primary/CR-OA-1373.pdf",
+      "new": "https://researchonline.lse.ac.uk/id/eprint/137907/",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-CALAMAI-NLPREVIEW-read",
+      "old": "review/routed-primary/CR-OA-1122.pdf",
+      "new": "https://arxiv.org/abs/2502.07541",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-BAILEY-MISREPORT-read",
+      "old": "review/routed-primary/BAILEY2022.pdf",
+      "new": "https://pubsonline.informs.org/doi/10.1287/mnsc.2024.05125",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-MOUSSA2024-read",
+      "old": "review/routed-primary/MOUSSA2024.pdf",
+      "new": "https://www.mdpi.com/1911-8074/17/8/326",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-MYTTON-CLOUD-read",
+      "old": "review/routed-primary/CR-OA-0014.pdf",
+      "new": "https://doi.org/10.1186/s13677-020-00185-8",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-JIA-THESIS-read",
+      "old": "review/routed-primary/CR-OA-0141.pdf",
+      "new": "https://ora.ox.ac.uk/objects/uuid:133d48da-725d-4467-a5e7-2082d5821537/files/dsx61dn043",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-SPANISH-NFRD-NLP-read",
+      "old": "review/routed-primary/CR-OA-1019.pdf",
+      "new": "https://doi.org/10.1186/s12302-025-01067-z",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-WATTIN-EVENTRISK-read",
+      "old": "review/routed-primary/CR-OA-2307.pdf",
+      "new": "https://doi.org/10.1088/2752-5295/adf912",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-ASSET-PLAN-2026-read",
+      "old": "review/routed-primary/CR-OA-2535.pdf",
+      "new": "https://doi.org/10.1038/s41467-026-72703-2",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-NZT-LOANS2026-read",
+      "old": "review/routed-primary/CR-OA-2554.pdf",
+      "new": "https://doi.org/10.1007/s10640-026-01101-5",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-HANG-CDP-LLM-read",
+      "old": "review/routed-primary/CR-OA-4422.pdf",
+      "new": "http://arxiv.org/abs/2511.00024",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-BUILDING-BENCHMARK-read",
+      "old": "review/routed-primary/CR-OA-4504.pdf",
+      "new": "https://arxiv.org/abs/2607.22006",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-SAVIN-ESGTOPICS-read",
+      "old": "review/routed-primary/CR-OA-4757.pdf",
+      "new": "https://doi.org/10.1371/journal.pone.0350762",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-ERP-GOVERNANCE-read",
+      "old": "review/routed-primary/CR-OA-5271.pdf",
+      "new": "https://doi.org/10.1007/s12053-026-10414-9",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-CETEX-UKTP2025-read",
+      "old": "review/routed-primary/CR-OA-0145.pdf",
+      "new": "https://researchonline.lse.ac.uk/id/eprint/130790/2/Supplementary_Data_to_Q12_Simplification.xlsx",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-HOSSEINNIAKANI-ICC2026-read",
+      "old": "review/routed-primary/NARRATIVE-ICC2026.pdf",
+      "new": "https://doi.org/10.1007/s11156-026-01503-y",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-AUASB2025-P1-read",
+      "old": "review/routed-primary/CR-OA-5523.pdf",
+      "new": "https://auasb.gov.au/media/eooobwth/auasb_rr13_sustainabilityworkshop_04-25.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-AUASB2025-P3-read",
+      "old": "review/routed-primary/CR-OA-5523.pdf",
+      "new": "https://auasb.gov.au/media/eooobwth/auasb_rr13_sustainabilityworkshop_04-25.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-AUASB2025-P4-read",
+      "old": "review/routed-primary/CR-OA-5523.pdf",
+      "new": "https://auasb.gov.au/media/eooobwth/auasb_rr13_sustainabilityworkshop_04-25.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-AUASB2025-P5-read",
+      "old": "review/routed-primary/CR-OA-5523.pdf",
+      "new": "https://auasb.gov.au/media/eooobwth/auasb_rr13_sustainabilityworkshop_04-25.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-AUASB2025-P6-read",
+      "old": "review/routed-primary/CR-OA-5523.pdf",
+      "new": "https://auasb.gov.au/media/eooobwth/auasb_rr13_sustainabilityworkshop_04-25.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-AUASB2025-P7-read",
+      "old": "review/routed-primary/CR-OA-5523.pdf",
+      "new": "https://auasb.gov.au/media/eooobwth/auasb_rr13_sustainabilityworkshop_04-25.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-AUASB2025-P8-read",
+      "old": "review/routed-primary/CR-OA-5523.pdf",
+      "new": "https://auasb.gov.au/media/eooobwth/auasb_rr13_sustainabilityworkshop_04-25.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-AUASB2025-P9-read",
+      "old": "review/routed-primary/CR-OA-5523.pdf",
+      "new": "https://auasb.gov.au/media/eooobwth/auasb_rr13_sustainabilityworkshop_04-25.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-AUASB2025-P10-read",
+      "old": "review/routed-primary/CR-OA-5523.pdf",
+      "new": "https://auasb.gov.au/media/eooobwth/auasb_rr13_sustainabilityworkshop_04-25.pdf",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-HALEY-SASB2025-read",
+      "old": "review/main-citation-screening/primary/MCS-1d7e287da870-6be4e37.pdf",
+      "new": "https://doi.org/10.1007/s11142-025-09912-5",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-BREUER-INNOVATION-read",
+      "old": "review/main-citation-screening/primary/MCS-5b7b96deeb1d-0654b07.pdf",
+      "new": "https://doi.org/10.2139/ssrn.3449813",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-KLAASSEN-MIX2024-read",
+      "old": "review/main-citation-screening/primary/MCS-3688d23b0075-7d30fb0.pdf",
+      "new": "https://doi.org/10.1371/journal.pclm.0000458",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-HAMED-JAOC-read",
+      "old": "review/uk-final-primary/CROSSREF-0.json",
+      "new": "https://doi.org/10.1108/jaoc-09-2024-0295",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-HAMED-SAMPJ-read",
+      "old": "review/uk-final-primary/CROSSREF-1.json",
+      "new": "https://doi.org/10.1108/sampj-04-2024-0348",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-KHATRI-ARJ-read",
+      "old": "review/uk-final-primary/CROSSREF-2.json",
+      "new": "https://doi.org/10.1108/arj-04-2024-0136",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-KHATRI-ANALYST-NVA-1",
+      "old": "review/routed-primary/NVA-KHATRI-ANALYST-1.json",
+      "new": "https://nva.sikt.no/registration/0198cc775d46-4d456f8a-e8d7-41bc-a1a9-1ed19f34cb0a",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "reference",
+      "id": "ROOT-KHATRI-ANALYST-NVA-2",
+      "old": "review/routed-primary/NVA-KHATRI-ANALYST-2.json",
+      "new": "https://nva.sikt.no/registration/0198cc775d46-4d456f8a-e8d7-41bc-a1a9-1ed19f34cb0a",
+      "scope": "source family landing page"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-SECR-ENERGY",
+      "old": "review/handoffs/corporate-reporting/sources/secr-evaluation-2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-SECR-COMPLIANCE",
+      "old": "review/handoffs/corporate-reporting/sources/secr-evaluation-2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-SECR-USE-COSTS",
+      "old": "review/handoffs/corporate-reporting/sources/secr-evaluation-2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-GREWAL-VOLUNTARY",
+      "old": "review/handoffs/corporate-reporting/sources/grewal-current-manuscript.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-GREENWASH",
+      "old": "review/handoffs/corporate-reporting/sources/grewal-greenwashing-2023.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-SECR-PIR",
+      "old": "review/handoffs/corporate-reporting/sources/secr-pir-oct2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-SCOPE3-COSTS",
+      "old": "review/handoffs/corporate-reporting/sources/scope3-call-analysis-2024.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-FRC-TCFD2022",
+      "old": "review/handoffs/corporate-reporting/sources/frc-tcfd-2022.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-JOUVENOT-EMISSIONS",
+      "old": "review/handoffs/corporate-reporting/sources/jouvenot-thesis.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-JOUVENOT-MARKETS",
+      "old": "review/handoffs/corporate-reporting/sources/jouvenot-thesis.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-BETTIGNIES-CSR",
+      "old": "review/handoffs/corporate-reporting/sources/bettignies-rev1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-BOAMAH-GOV",
+      "old": "review/handoffs/corporate-reporting/sources/boamah-2022.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-BABOUKARDOS-VALUE",
+      "old": "review/handoffs/corporate-reporting/sources/baboukardos-2017.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-MATTHEWS-VALUE",
+      "old": "review/handoffs/corporate-reporting/sources/matthews-whiterose.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-TAURINGANA-GUIDANCE",
+      "old": "review/handoffs/corporate-reporting/sources/tauringana-2015.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-ATTENBOROUGH-QUALITY",
+      "old": "review/handoffs/corporate-reporting/sources/attenborough-2022.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-UPRETI-PRICING",
+      "old": "review/handoffs/corporate-reporting/sources/upreti-2025.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-RAUNGSOMBUT-INVESTORS",
+      "old": "review/handoffs/corporate-reporting/sources/raungsombut-thesis.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-RAUNGSOMBUT-PAYOUT",
+      "old": "review/handoffs/corporate-reporting/sources/raungsombut-thesis.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-RAUNGSOMBUT-CASH",
+      "old": "review/handoffs/corporate-reporting/sources/raungsombut-thesis.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-BOLTON-KACPERCZYK",
+      "old": "review/searches/uk-final-targeted-search.json"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-AYOOLA-MEASUREMENT",
+      "old": "review/handoffs/corporate-reporting/sources/ayoola-scope2-2026.docx"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-LIU-LEGITIMACY",
+      "old": "review/handoffs/corporate-reporting/sources/liu-2023.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-GERGED-COSTCAP",
+      "old": "review/handoffs/corporate-reporting/sources/gerged-equity-2021.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-OROURKE-SCENARIOS",
+      "old": "review/handoffs/corporate-reporting/sources/orourke-scenarios2024-pure.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-YASAR-SCOPE3",
+      "old": "review/handoffs/corporate-reporting/sources/yasar-2023.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-PHILLPOTTS-SME",
+      "old": "review/handoffs/corporate-reporting/sources/phillpotts-2025.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-FRC-CLIMATE2020",
+      "old": "review/handoffs/corporate-reporting/sources/frc-climate-2020.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-ALSAIFI-CARBON",
+      "old": "review/handoffs/corporate-reporting/sources/alsaifi-carbon-2021.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-ALSAIFI-FIN",
+      "old": "review/handoffs/corporate-reporting/sources/alsaifi-financial-2020.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-ALSAIFI-MARKET",
+      "old": "review/handoffs/corporate-reporting/sources/alsaifi-market-2020.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-BROWN-DESIGN",
+      "old": "review/handoffs/corporate-reporting/sources/brown-2022.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-BOWLER-SME",
+      "old": "review/handoffs/corporate-reporting/sources/bowler-brewery-2024.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-ALSAIFI-RISK",
+      "old": "review/handoffs/corporate-reporting/sources/alsaifi-thesis-2019.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-AECOM-PRIVATE-BASELINE",
+      "old": "review/handoffs/corporate-reporting/sources/aecom-private-2021.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-ACCA-IFRS-READINESS",
+      "old": "review/handoffs/corporate-reporting/sources/acca-ifrs-readiness-2022.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-ARNOLD-ASSET-TRACEABILITY",
+      "old": "review/handoffs/corporate-reporting/sources/transferred-emissions-2023.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-ARNOLD-INTENSITY-LIMITS",
+      "old": "review/handoffs/corporate-reporting/sources/transferred-emissions-2023.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-ASHIZAWA-MATERIALITY",
+      "old": "review/handoffs/corporate-reporting/sources/csrd-issb-thesis-2026-retry.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-CRC-ENERGY-PREDECESSOR",
+      "old": "review/handoffs/corporate-reporting/sources/crc-econometric-2015.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-CRC-PROCESS-PREDECESSOR",
+      "old": "review/handoffs/corporate-reporting/sources/crc-synthesis-2015.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-STAPLEDON-READINESS",
+      "old": "review/handoffs/corporate-reporting/sources/transition-readiness-2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-TPI-FCA-RECOMMENDATIONS",
+      "old": "review/handoffs/corporate-reporting/sources/tpi-fca-2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-VENTURINI-PHYSICAL-ADAPTATION",
+      "old": "review/handoffs/corporate-reporting/sources/venturini-2025.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-VENTURINI-INVESTOR-DEMAND",
+      "old": "review/handoffs/corporate-reporting/sources/venturini-2025.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-PAREEK-INSTITUTIONAL",
+      "old": "review/handoffs/corporate-reporting/sources/varieties-esg-2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-ACCA-EXTRACTIVES-CONNECTIVITY",
+      "old": "review/handoffs/corporate-reporting/sources/acca-extractive-comparative-2021.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-ACCA-EXTRACTIVES-SMALL-COMPANIES",
+      "old": "review/handoffs/corporate-reporting/sources/acca-extractive-followup-2021.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-TANG-ADAPTATION-NONDISCLOSURE",
+      "old": "review/handoffs/corporate-reporting/sources/adaptation-nondisclosure-2022.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-BANKAR-TRANSITION-PLAN-EXISTENCE",
+      "old": "review/handoffs/corporate-reporting/sources/klumpes-transition-2025.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-FCA-SUCCESSOR-VERSION-BOUNDARY",
+      "old": "review/handoffs/corporate-reporting/sources/fca-ps26-19.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-BOLTON-MANDATE-DESIGN",
+      "old": "review/handoffs/corporate-reporting/sources/bolton-carbon-mandate2021.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-RAJE-LEGAL-PREMISE-CAUTION",
+      "old": "review/handoffs/corporate-reporting/sources/raje-disclosure-law-2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-TROSHANI-INFRASTRUCTURE",
+      "old": "review/handoffs/corporate-reporting/sources/troshani-infrastructure2024.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-GUENTHER-STAKEHOLDER-DEMAND",
+      "old": "review/handoffs/corporate-reporting/sources/stakeholder-reporting-2019.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-PHILLPOTTS-SCOPE3-MEASUREMENT",
+      "old": "review/handoffs/corporate-reporting/sources/phillpotts-thesis-2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-CAI-CASE-LIMITS",
+      "old": "review/handoffs/corporate-reporting/sources/cai-shell2022.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-ORSINI-SCOPE1",
+      "old": "review/handoffs/corporate-reporting/sources/orsini2022-nva.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-ORSINI-RATING-CONSTRUCTS",
+      "old": "review/handoffs/corporate-reporting/sources/orsini2022-nva.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-FRC-SCENARIO-PRACTICE",
+      "old": "review/handoffs/corporate-reporting/sources/frc-scenario2021.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-SULLIVAN-GOULDSON-USE",
+      "old": "review/handoffs/corporate-reporting/sources/sullivan-limits-wp104.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-EV-SHIRAI-PLAN-CREDIBILITY",
+      "old": "review/handoffs/corporate-reporting/sources/shirai-transition2023.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "FP-E026",
+      "old": "review/corpus-primary/LC-1c4b33fc5a8e-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E01",
+      "old": "review/handoffs/energy-green-claims/sources/esos-phase-1-2017.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E03",
+      "old": "review/handoffs/energy-green-claims/sources/esos-phase-3-interim-2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E04",
+      "old": "review/handoffs/energy-green-claims/sources/esos-phase-3-interim-2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E05",
+      "old": "review/handoffs/energy-green-claims/sources/esos-phase-3-interim-2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E06",
+      "old": "review/handoffs/energy-green-claims/sources/esos-phase-3-interim-2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E07",
+      "old": "review/handoffs/energy-green-claims/sources/esos-phase-2-2020.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E08",
+      "old": "review/handoffs/energy-green-claims/sources/esos-evidence-review-phase1-2020.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E10",
+      "old": "review/handoffs/energy-green-claims/sources/energy-audit-comparability-2017.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E11",
+      "old": "review/handoffs/energy-green-claims/sources/esos-phase-1-2017.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E15",
+      "old": "review/handoffs/energy-green-claims/sources/which-green-claims-2025.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E16",
+      "old": "review/handoffs/energy-green-claims/sources/which-green-claims-2025.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E26",
+      "old": "review/handoffs/energy-green-claims/sources/lifecycle-estimates-2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E28",
+      "old": "review/handoffs/energy-green-claims/sources/augmenting-audits-2017.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E40",
+      "old": "review/handoffs/energy-green-claims/sources/ec-green-claims-2014.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E41",
+      "old": "review/handoffs/energy-green-claims/sources/defra-consumer-green-terms-2011.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E42",
+      "old": "review/handoffs/energy-green-claims/sources/john-lewis-label-trial-2014.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E44",
+      "old": "review/handoffs/energy-green-claims/sources/clientearth-seafood-2011.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E45",
+      "old": "review/handoffs/energy-green-claims/sources/bernini-method-review-2023.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E47",
+      "old": "review/handoffs/energy-green-claims/sources/fella-bausa-2024.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E50",
+      "old": "review/handoffs/energy-green-claims/sources/esos-phase-3-interim-2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E51",
+      "old": "review/handoffs/energy-green-claims/sources/marshell-oil-2023.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E52",
+      "old": "review/handoffs/energy-green-claims/sources/elizabeth-arden-2024.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E53",
+      "old": "review/handoffs/energy-green-claims/sources/lees-cleaning-2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E55",
+      "old": "review/handoffs/energy-green-claims/sources/sicherer-thesis-2025.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E57",
+      "old": "review/handoffs/energy-green-claims/sources/li-oil-claims-2022.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E61",
+      "old": "review/handoffs/energy-green-claims/sources/ev0430-final.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E62",
+      "old": "review/handoffs/energy-green-claims/sources/ec-green-claims-2014.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-E63",
+      "old": "review/handoffs/energy-green-claims/sources/ec-green-claims-2014.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-EV-KASIM2018-C3",
+      "old": "review/handoffs/root-context/sources/kasim-2018.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-EV-KAWASHIMA2022",
+      "old": "review/handoffs/root-context/sources/FP-C-a6b641f9ac34.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-EV-ODWYER2020",
+      "old": "review/handoffs/root-context/sources/CR-OA-0152.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-EV-GOZLUGOL2023",
+      "old": "review/handoffs/root-context/sources/CR-OA-0135.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-EV-BEBBINGTON2020",
+      "old": "review/handoffs/root-context/sources/CR-OA-0557.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-EV-AMELI2021",
+      "old": "review/handoffs/root-context/sources/CR-OA-0228.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-EV-ARMOUR2022",
+      "old": "review/handoffs/root-context/sources/CR-OA-0269.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-EV-KNIGHT2010-C4",
+      "old": "review/handoffs/root-context/sources/finance-of-climate-change-thesis.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-EV-BOECBES2022",
+      "old": "review/handoffs/root-context/sources/boe-cbes-results-2022.html"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-EV-OECDMAPPING2026",
+      "old": "review/handoffs/root-context/sources/oecd-mapping-metrics-2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-EV-CAMPBELLSLACK2008",
+      "old": "review/handoffs/root-context/sources/campbell-slack-2008-acca104.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-EV-CHIU2025",
+      "old": "review/handoffs/root-context/sources/chiu-2025-investment-management.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-EV-KRUEGER2015-VALUATION",
+      "old": "review/handoffs/root-context/sources/krueger-2015-february.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-EV-GOETTSCHE2025",
+      "old": "review/handoffs/root-context/sources/materiality-classifications-2025.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-ADD-EV-KLAASSEN-BOUNDARIES",
+      "old": "review/handoffs/corporate-reporting/addendum/sources/harmonizing-2021-published.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-ADD-EV-BREIJER-READABILITY",
+      "old": "review/handoffs/corporate-reporting/addendum/sources/breijer-2024-published.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "CR-ADD-EV-BREIJER-MARKETS",
+      "old": "review/handoffs/corporate-reporting/addendum/sources/breijer-2024-published.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "FP-E128",
+      "old": "review/handoffs/financial-pensions/information-use-addendum/leonelli-columbia.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "FP-E130",
+      "old": "review/handoffs/financial-pensions/information-use-addendum/taxonomy-investor-heterogeneity.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-ADD-E01",
+      "old": "review/handoffs/energy-green-claims/addendum-citation-lane/sources/beyer-final.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "EGC-ADD-E02",
+      "old": "review/handoffs/energy-green-claims/addendum-citation-lane/sources/beyer-final.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-E-CHL",
+      "old": "review/searches/christensen-2021.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-E-GIPPER",
+      "old": "review/searches/gipper-2024.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-E-DUFLO",
+      "old": "review/searches/duflo-2013.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-PAP-E",
+      "old": "review/corpus-primary/LC-64415b881844-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-BINGLER-E",
+      "old": "review/corpus-primary/LC-90e0fa152729-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-ALLCOTT-E",
+      "old": "review/searches/allcott-june2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-SPAANS-E",
+      "old": "review/searches/spaans-2024.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-ECB2872-E",
+      "old": "review/corpus-primary/LC-710319f9e7d6-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-ECB2882-E",
+      "old": "review/corpus-primary/LC-71d8997f68ef-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-YANG-E",
+      "old": "review/searches/yang-current.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-TOMAR-E",
+      "old": "review/searches/tomar-jan2023.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-DEFRA2010-E",
+      "old": "review/searches/defra-2010.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-IMAI-E",
+      "old": "review/searches/imai-march2025.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-TAUFIQUE-E",
+      "old": "review/searches/taufique-published-copy.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-ba2bc49a27fa-E",
+      "old": "review/corpus-primary/LC-ba2bc49a27fa-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-d47337bd34d6-E",
+      "old": "review/corpus-primary/LC-d47337bd34d6-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-26909bc97ba2-E",
+      "old": "review/corpus-primary/LC-26909bc97ba2-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-c9fd6c8c0c1a-E",
+      "old": "review/corpus-primary/LC-c9fd6c8c0c1a-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-82076937322f-E",
+      "old": "review/corpus-primary/LC-82076937322f-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-3cfb88d69c4e-E",
+      "old": "review/corpus-primary/LC-3cfb88d69c4e-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-890a3cd874ce-E",
+      "old": "review/corpus-primary/LC-890a3cd874ce-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-92d8bb4ad4e8-E",
+      "old": "review/corpus-primary/LC-92d8bb4ad4e8-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-3127e544e713-E",
+      "old": "review/corpus-primary/LC-3127e544e713-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-49ca4c1db8ff-E",
+      "old": "review/corpus-primary/LC-49ca4c1db8ff-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-a0e8dd72e7a7-E",
+      "old": "review/corpus-primary/LC-a0e8dd72e7a7-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-7fb231de3ced-E",
+      "old": "review/corpus-primary/LC-7fb231de3ced-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-2bf0bc931f96-E",
+      "old": "review/corpus-primary/LC-2bf0bc931f96-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-570ebc1a57a7-E",
+      "old": "review/corpus-primary/LC-570ebc1a57a7-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-a406c75f532b-E",
+      "old": "review/corpus-primary/LC-a406c75f532b-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-88232430462d-E",
+      "old": "review/corpus-primary/LC-88232430462d-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-0133ecd7d1be-E",
+      "old": "review/corpus-primary/LC-0133ecd7d1be-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-f164f7ee9524-E",
+      "old": "review/corpus-primary/LC-f164f7ee9524-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-894e45c2f461-E",
+      "old": "review/corpus-primary/LC-894e45c2f461-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-LC-98a5aa82e5ab-E",
+      "old": "review/corpus-primary/LC-98a5aa82e5ab-1.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-CARTER-SCOPE3-E",
+      "old": "review/routed-primary/CR-OA-0421-recovered.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-PHANG-CONTROL-E",
+      "old": "review/routed-primary/CR-OA-0770-recovered.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-WALTON-NZ-E",
+      "old": "review/routed-primary/CR-OA-1495.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-CHAN-LIM-E",
+      "old": "review/routed-primary/CR-OA-0701.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-ANDREW-CORTESE2011-E",
+      "old": "review/routed-primary/ANDREW-CORTESE2011.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-BROADSTOCK2017-E",
+      "old": "review/routed-primary/BROADSTOCK2017.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-JIANG2024-E",
+      "old": "review/searches/jiang-sample-methods-web.txt"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-SOLOMON2011-E",
+      "old": "review/routed-primary/SOLOMON2011.html"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-DEVILLIERS-NFRD-E",
+      "old": "review/routed-primary/DEVILLIERS-REPRINT.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-BILICKA-TAX-E",
+      "old": "review/routed-primary/BILICKA-CESIFO9030.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-SULLIVAN2012-E",
+      "old": "review/routed-primary/SULLIVAN-BRISTOL.html"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-FIECHTER2022-E",
+      "old": "review/searches/fiechter-methods-results-web.txt"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-MATSUMURA-MATERIALITY-E",
+      "old": "review/routed-primary/CR-OA-1016.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-CANAL-VIEIRA2024-E",
+      "old": "review/routed-primary/CR-OA-0748.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-MONASTEROLO2017-E",
+      "old": "review/routed-primary/CR-OA-0996.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-OECD-EPILLAR2020-E",
+      "old": "review/routed-primary/CR-OA-0788.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-SHIMWELA2026-E",
+      "old": "review/routed-primary/CR-OA-0208.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-SILVIA2026-E",
+      "old": "review/routed-primary/CR-OA-0430.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-NI-CHATREPORT-E",
+      "old": "review/routed-primary/CR-OA-1034.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-KARATZOUDI-RISK2025-E",
+      "old": "review/routed-primary/CR-OA-0222.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-YADAV2025-E",
+      "old": "review/routed-primary/CR-OA-1237.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-BUANA2026-E",
+      "old": "review/routed-primary/CR-OA-2135.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-KIM2026-E",
+      "old": "review/routed-primary/KIM2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-SPACEY-ADAPTATION-E",
+      "old": "review/routed-primary/CR-OA-1312.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-WEAVER-AMBITION-E",
+      "old": "review/routed-primary/CR-OA-2116.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-MAN-CRYPTO-E",
+      "old": "review/routed-primary/CR-OA-0083.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-ZENGHELIS-STERN2016-E",
+      "old": "review/routed-primary/CR-OA-0278.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-MURPHY-SEABROOKE-E",
+      "old": "review/routed-primary/CR-OA-0780.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-TPI-STOCKTAKES-E",
+      "old": "review/routed-primary/CR-OA-0203.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-CALAMAI-NLPREVIEW-E",
+      "old": "review/routed-primary/CR-OA-1122.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-BAILEY-MISREPORT-E",
+      "old": "review/routed-primary/BAILEY2022.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-MOUSSA2024-E",
+      "old": "review/routed-primary/MOUSSA2024.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-MYTTON-CLOUD-E",
+      "old": "review/routed-primary/CR-OA-0014.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-JIA-THESIS-E",
+      "old": "review/routed-primary/CR-OA-0141.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-SPANISH-NFRD-NLP-E",
+      "old": "review/routed-primary/CR-OA-1019.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-WATTIN-EVENTRISK-E",
+      "old": "review/routed-primary/CR-OA-2307.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-ASSET-PLAN-2026-E",
+      "old": "review/routed-primary/CR-OA-2535.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-NZT-LOANS2026-E",
+      "old": "review/routed-primary/CR-OA-2554.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-HANG-CDP-LLM-E",
+      "old": "review/routed-primary/CR-OA-4422.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-BUILDING-BENCHMARK-E",
+      "old": "review/routed-primary/CR-OA-4504.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-SAVIN-ESGTOPICS-E",
+      "old": "review/routed-primary/CR-OA-4757.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-ERP-GOVERNANCE-E",
+      "old": "review/routed-primary/CR-OA-5271.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-CETEX-UKTP2025-E",
+      "old": "review/routed-primary/CR-OA-0145.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-HOSSEINNIAKANI-ICC2026-E",
+      "old": "review/routed-primary/NARRATIVE-ICC2026.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-AUASB2025-P1-E",
+      "old": "review/routed-primary/CR-OA-5523.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-AUASB2025-P3-E",
+      "old": "review/routed-primary/CR-OA-5523.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-AUASB2025-P4-E",
+      "old": "review/routed-primary/CR-OA-5523.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-AUASB2025-P5-E",
+      "old": "review/routed-primary/CR-OA-5523.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-AUASB2025-P6-E",
+      "old": "review/routed-primary/CR-OA-5523.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-AUASB2025-P7-E",
+      "old": "review/routed-primary/CR-OA-5523.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-AUASB2025-P8-E",
+      "old": "review/routed-primary/CR-OA-5523.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-AUASB2025-P9-E",
+      "old": "review/routed-primary/CR-OA-5523.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-AUASB2025-P10-E",
+      "old": "review/routed-primary/CR-OA-5523.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-HALEY-SASB2025-E",
+      "old": "review/main-citation-screening/primary/MCS-1d7e287da870-6be4e37.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-BREUER-INNOVATION-E",
+      "old": "review/main-citation-screening/primary/MCS-5b7b96deeb1d-0654b07.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-KLAASSEN-MIX2024-E",
+      "old": "review/main-citation-screening/primary/MCS-3688d23b0075-7d30fb0.pdf"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-HAMED-JAOC-E",
+      "old": "review/uk-final-primary/CROSSREF-0.json"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-HAMED-SAMPJ-E",
+      "old": "review/uk-final-primary/CROSSREF-1.json"
+    },
+    {
+      "kind": "omit-bundled-copy-link",
+      "id": "ROOT-KHATRI-ARJ-E",
+      "old": "review/uk-final-primary/CROSSREF-2.json"
+    }
+  ]
+}
