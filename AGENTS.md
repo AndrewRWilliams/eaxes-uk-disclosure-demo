@@ -1,0 +1,11 @@
+# E-Axes UK disclosure demo
+
+The objective is to show what literature adds to each archived OCPM score for nine UK disclosure policies. Explain each policy and acronym before the cross-score synthesis. Keep concrete plain-English score comments, policy synthesis and optional detailed research. Bolton explains the qualification; it does not replace evidence. Match the existing dark visual design derived from the living-review mockup.
+
+The review remains in progress; do not call it exhaustive. Preserve archived source scores and trace comments to references. Green Claims Code (465) and ESOS (696) Ambition are Not scored, not substantive zero ratings; the archive does not establish an official N/A reason. Pension regulation (695) Comprehensiveness is an active 0/100. All nine Stringency scores carry source reconciliation warnings. Do not silently turn those into corrected OCPM values or call the demo's interpretations official OCPM corrections. Frozen source records, later overlays and evidence gaps remain distinguishable.
+
+This public repository contains only the existing public demo and evidence metadata, not the full local research corpus or private PDFs. Do not add private documents, credentials, logs or machine/session files. All newly split JSON under `src/data/` was already embedded in the public index.
+
+Edit `src/template.html`, `assets/` and the appropriate `src/data/*.json`. Run `python3 scripts/build.py` to generate `index.html`; do not edit its embedded JSON directly. This portable builder assembles existing records; it does not rerun the research workflow. When evidence changes, reconcile its research exports separately and show provenance. Research/reference downloads under `review/` are existing public exports.
+
+Preview with `bash scripts/preview.sh`, port 3000 on 0.0.0.0. Use the environment's authenticated HTTP preview from a phone. No npm, database, API key or extra Python packages are required. After an interface change inspect the policy introduction, score comments, research details, mobile layout and download links. Use a task branch; commits pushed to GitHub do not automatically update the current Vercel deployment. Public deployment is a separate action requiring a user request. Fetch the latest intended branch when starting subsequent Cloud tasks.
