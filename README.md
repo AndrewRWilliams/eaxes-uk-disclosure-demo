@@ -11,19 +11,3 @@ The public copy links to source publications on their original hosts. Local rese
 The large screening-ledger download is gzip-compressed; decompress it to obtain the original JSON bytes.
 
 Oxford Climate Policy Monitor data: Oxford Climate Policy Hub, University of Oxford, CC BY 4.0. Records selected and restructured; original values unchanged. Literature cutoff: 27 November 2026. The interface and research synthesis are a separate E-Axes demonstration. Libre Franklin fonts retain their bundled SIL Open Font License in `assets/OFL-Libre-Franklin.txt`.
-
-
-## Cloud development
-
-The live shareable demo is https://eaxes-uk-disclosure.vercel.app/ . The current Vercel deployment was uploaded independently; GitHub pushes do not automatically publish to it.
-
-Python 3 standard library is sufficient:
-
-```sh
-python3 scripts/build.py
-bash scripts/preview.sh
-```
-
-Use port 3000 through the Cloud environment's authenticated HTTP preview. The app is static and needs no credentials. Edit `src/template.html` for page structure, `assets/` for behavior/styles, and `src/data/*.json` for the four existing evidence/commentary overlays. The builder validates and embeds those JSON files without recomputing scores. On introduction, this authoring split reproduced the published index byte for byte.
-
-Use a task branch, save changes to GitHub, and fetch that branch when starting another session. Previewing is separate from updating the public deployment. The full local literature-review pipeline and private PDF corpus are not part of this public workspace.
